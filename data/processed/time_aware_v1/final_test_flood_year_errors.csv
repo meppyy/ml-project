@@ -1,0 +1,136 @@
+YEAR,CUTOFF,MODEL,PARAMS,ACTUAL,PREDICTED,SCORE,OUTCOME
+1992,March,Logistic Regression,"{""C"": 1.0}",1,0,0.3056190276407384,Missed
+2007,March,Logistic Regression,"{""C"": 1.0}",1,0,0.3547853064022171,Missed
+2013,March,Logistic Regression,"{""C"": 1.0}",1,1,0.6705422859631379,Caught
+1992,March,Decision Tree,"{""max_depth"": 3}",1,0,0.0,Missed
+2007,March,Decision Tree,"{""max_depth"": 3}",1,0,0.0,Missed
+2013,March,Decision Tree,"{""max_depth"": 3}",1,0,0.0,Missed
+1992,March,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+2007,March,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+2013,March,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+1992,March,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.26137710782725,Missed
+2007,March,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.27993639498184514,Missed
+2013,March,Naive Bayes,"{""var_smoothing"": 1e-09}",1,1,0.5655809973867809,Caught
+1992,March,SVM,"{""C"": 10.0}",1,0,-3.4930625817985295,Missed
+2007,March,SVM,"{""C"": 10.0}",1,0,-3.741585244150788,Missed
+2013,March,SVM,"{""C"": 10.0}",1,0,-2.3019447722127406,Missed
+1992,March,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+2007,March,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+2013,March,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+1992,March,Flag-all,fixed baseline,1,1,1.0,Caught
+2007,March,Flag-all,fixed baseline,1,1,1.0,Caught
+2013,March,Flag-all,fixed baseline,1,1,1.0,Caught
+1992,March,Latest-month Logistic Regression,fixed baseline,1,0,0.3850693799618351,Missed
+2007,March,Latest-month Logistic Regression,fixed baseline,1,0,0.40493626070181016,Missed
+2013,March,Latest-month Logistic Regression,fixed baseline,1,1,0.5267281613038048,Caught
+1992,March,Cumulative Logistic Regression,fixed baseline,1,0,0.3351822450520815,Missed
+2007,March,Cumulative Logistic Regression,fixed baseline,1,0,0.3582881874476233,Missed
+2013,March,Cumulative Logistic Regression,fixed baseline,1,1,0.5593674638229196,Caught
+1992,May,Logistic Regression,"{""C"": 0.1}",1,0,0.19755762642891692,Missed
+2007,May,Logistic Regression,"{""C"": 0.1}",1,0,0.2524163622988048,Missed
+2013,May,Logistic Regression,"{""C"": 0.1}",1,0,0.29687381977902644,Missed
+1992,May,Decision Tree,"{""max_depth"": 2}",1,0,0.0,Missed
+2007,May,Decision Tree,"{""max_depth"": 2}",1,0,0.0,Missed
+2013,May,Decision Tree,"{""max_depth"": 2}",1,0,0.0,Missed
+1992,May,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+2007,May,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+2013,May,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+1992,May,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.0005422048419623848,Missed
+2007,May,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.19274052792728175,Missed
+2013,May,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.0024161513546401324,Missed
+1992,May,SVM,"{""C"": 1.0}",1,0,-1.7454830256407419,Missed
+2007,May,SVM,"{""C"": 1.0}",1,0,-1.8394177771545033,Missed
+2013,May,SVM,"{""C"": 1.0}",1,0,-1.7838058989349888,Missed
+1992,May,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+2007,May,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+2013,May,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+1992,May,Flag-all,fixed baseline,1,1,1.0,Caught
+2007,May,Flag-all,fixed baseline,1,1,1.0,Caught
+2013,May,Flag-all,fixed baseline,1,1,1.0,Caught
+1992,May,Latest-month Logistic Regression,fixed baseline,1,0,0.39250816445098274,Missed
+2007,May,Latest-month Logistic Regression,fixed baseline,1,0,0.35806579075118883,Missed
+2013,May,Latest-month Logistic Regression,fixed baseline,1,0,0.26824000393565545,Missed
+1992,May,Cumulative Logistic Regression,fixed baseline,1,0,0.18740939820689487,Missed
+2007,May,Cumulative Logistic Regression,fixed baseline,1,0,0.2846031557596626,Missed
+2013,May,Cumulative Logistic Regression,fixed baseline,1,0,0.1850281793482373,Missed
+1992,June,Logistic Regression,"{""C"": 0.1}",1,0,0.20280526376948188,Missed
+2007,June,Logistic Regression,"{""C"": 0.1}",1,0,0.19012027476305385,Missed
+2013,June,Logistic Regression,"{""C"": 0.1}",1,1,0.6690875261122123,Caught
+1992,June,Decision Tree,"{""max_depth"": 3}",1,0,0.0,Missed
+2007,June,Decision Tree,"{""max_depth"": 3}",1,0,0.0,Missed
+2013,June,Decision Tree,"{""max_depth"": 3}",1,0,0.0,Missed
+1992,June,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+2007,June,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+2013,June,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+1992,June,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.0009344473457561762,Missed
+2007,June,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.12293039087793584,Missed
+2013,June,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.016015173765921344,Missed
+1992,June,SVM,"{""C"": 10.0}",1,0,-2.1312113598594737,Missed
+2007,June,SVM,"{""C"": 10.0}",1,0,-1.908706571510856,Missed
+2013,June,SVM,"{""C"": 10.0}",1,0,-1.670726640283517,Missed
+1992,June,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+2007,June,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+2013,June,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+1992,June,Flag-all,fixed baseline,1,1,1.0,Caught
+2007,June,Flag-all,fixed baseline,1,1,1.0,Caught
+2013,June,Flag-all,fixed baseline,1,1,1.0,Caught
+1992,June,Latest-month Logistic Regression,fixed baseline,1,1,0.5770938126542628,Caught
+2007,June,Latest-month Logistic Regression,fixed baseline,1,0,0.3674677572750852,Missed
+2013,June,Latest-month Logistic Regression,fixed baseline,1,1,0.8800761190504224,Caught
+1992,June,Cumulative Logistic Regression,fixed baseline,1,0,0.17140202682544503,Missed
+2007,June,Cumulative Logistic Regression,fixed baseline,1,0,0.13477199943624818,Missed
+2013,June,Cumulative Logistic Regression,fixed baseline,1,1,0.5722476989017115,Caught
+1992,July,Logistic Regression,"{""C"": 0.1}",1,0,0.14202178984448166,Missed
+2007,July,Logistic Regression,"{""C"": 0.1}",1,0,0.2707857091793406,Missed
+2013,July,Logistic Regression,"{""C"": 0.1}",1,1,0.5266425571351014,Caught
+1992,July,Decision Tree,"{""max_depth"": 3}",1,0,0.0,Missed
+2007,July,Decision Tree,"{""max_depth"": 3}",1,0,0.0,Missed
+2013,July,Decision Tree,"{""max_depth"": 3}",1,0,0.0,Missed
+1992,July,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+2007,July,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+2013,July,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+1992,July,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.00039412236119482704,Missed
+2007,July,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.13304609400482123,Missed
+2013,July,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.008537380983894926,Missed
+1992,July,SVM,"{""C"": 0.1}",1,0,-0.9567008168333717,Missed
+2007,July,SVM,"{""C"": 0.1}",1,0,-0.7659770655694322,Missed
+2013,July,SVM,"{""C"": 0.1}",1,0,-0.44643463289904844,Missed
+1992,July,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+2007,July,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+2013,July,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+1992,July,Flag-all,fixed baseline,1,1,1.0,Caught
+2007,July,Flag-all,fixed baseline,1,1,1.0,Caught
+2013,July,Flag-all,fixed baseline,1,1,1.0,Caught
+1992,July,Latest-month Logistic Regression,fixed baseline,1,0,0.41625866709786385,Missed
+2007,July,Latest-month Logistic Regression,fixed baseline,1,1,0.5849677461300532,Caught
+2013,July,Latest-month Logistic Regression,fixed baseline,1,0,0.4690488755487504,Missed
+1992,July,Cumulative Logistic Regression,fixed baseline,1,0,0.29535567291090714,Missed
+2007,July,Cumulative Logistic Regression,fixed baseline,1,0,0.4404295083966356,Missed
+2013,July,Cumulative Logistic Regression,fixed baseline,1,1,0.5532372683094913,Caught
+1992,September,Logistic Regression,"{""C"": 0.1}",1,0,0.10126033779804529,Missed
+2007,September,Logistic Regression,"{""C"": 0.1}",1,0,0.059897294751787414,Missed
+2013,September,Logistic Regression,"{""C"": 0.1}",1,0,0.27799406708586216,Missed
+1992,September,Decision Tree,"{""max_depth"": 2}",1,0,0.0,Missed
+2007,September,Decision Tree,"{""max_depth"": 2}",1,0,0.0,Missed
+2013,September,Decision Tree,"{""max_depth"": 2}",1,0,0.0,Missed
+1992,September,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+2007,September,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+2013,September,KNN,"{""n_neighbors"": 3}",1,0,0.0,Missed
+1992,September,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.0003725843411210858,Missed
+2007,September,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0.18510646270022707,Missed
+2013,September,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,3.8455096916124164e-05,Missed
+1992,September,SVM,"{""C"": 1.0}",1,0,-1.509777043304426,Missed
+2007,September,SVM,"{""C"": 1.0}",1,0,-1.3604378991487716,Missed
+2013,September,SVM,"{""C"": 1.0}",1,0,-1.0681950344910853,Missed
+1992,September,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+2007,September,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+2013,September,DummyClassifier (prior),fixed baseline,1,0,0.0375,Missed
+1992,September,Flag-all,fixed baseline,1,1,1.0,Caught
+2007,September,Flag-all,fixed baseline,1,1,1.0,Caught
+2013,September,Flag-all,fixed baseline,1,1,1.0,Caught
+1992,September,Latest-month Logistic Regression,fixed baseline,1,1,0.5090162421801034,Caught
+2007,September,Latest-month Logistic Regression,fixed baseline,1,1,0.5460653282321459,Caught
+2013,September,Latest-month Logistic Regression,fixed baseline,1,1,0.5124373378370792,Caught
+1992,September,Cumulative Logistic Regression,fixed baseline,1,0,0.39690112052513765,Missed
+2007,September,Cumulative Logistic Regression,fixed baseline,1,1,0.640358960697404,Caught
+2013,September,Cumulative Logistic Regression,fixed baseline,1,1,0.5055430974578703,Caught

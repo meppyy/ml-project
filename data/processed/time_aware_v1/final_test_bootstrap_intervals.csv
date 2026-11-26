@@ -1,0 +1,226 @@
+Cutoff,Model,Metric,CI95_Lower,CI95_Upper,Bootstrap_Resamples
+March,Logistic Regression,Recall,0.0,1.0,2000
+March,Logistic Regression,Precision,0.0,0.2857142857142857,2000
+March,Logistic Regression,F1,0.0,0.4,2000
+March,Logistic Regression,ROC_AUC,0.0196078431372549,0.8823529411764706,2000
+March,Logistic Regression,Average_Precision,0.06480674222609707,0.5,2000
+March,Decision Tree,Recall,0.0,0.0,2000
+March,Decision Tree,Precision,0.0,0.0,2000
+March,Decision Tree,F1,0.0,0.0,2000
+March,Decision Tree,ROC_AUC,0.16176470588235295,0.3382352941176471,2000
+March,Decision Tree,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+March,KNN,Recall,0.0,0.0,2000
+March,KNN,Precision,0.0,0.0,2000
+March,KNN,F1,0.0,0.0,2000
+March,KNN,ROC_AUC,0.39705882352941174,0.5,2000
+March,KNN,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+March,Naive Bayes,Recall,0.0,1.0,2000
+March,Naive Bayes,Precision,0.0,0.13636363636363635,2000
+March,Naive Bayes,F1,0.0,0.23529411764705882,2000
+March,Naive Bayes,ROC_AUC,0.14705882352941177,0.5980392156862745,2000
+March,Naive Bayes,Average_Precision,0.07113864438748367,0.16666666666666666,2000
+March,SVM,Recall,0.0,0.0,2000
+March,SVM,Precision,0.0,0.0,2000
+March,SVM,F1,0.0,0.0,2000
+March,SVM,ROC_AUC,0.058823529411764705,0.6080882352941163,2000
+March,SVM,Average_Precision,0.06699346405228758,0.17855567165911937,2000
+March,DummyClassifier (prior),Recall,0.0,0.0,2000
+March,DummyClassifier (prior),Precision,0.0,0.0,2000
+March,DummyClassifier (prior),F1,0.0,0.0,2000
+March,DummyClassifier (prior),ROC_AUC,0.5,0.5,2000
+March,DummyClassifier (prior),Average_Precision,0.08108108108108109,0.08108108108108109,2000
+March,Flag-all,Recall,1.0,1.0,2000
+March,Flag-all,Precision,0.08108108108108109,0.08108108108108109,2000
+March,Flag-all,F1,0.15,0.15,2000
+March,Flag-all,ROC_AUC,0.5,0.5,2000
+March,Flag-all,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+March,Latest-month Logistic Regression,Recall,0.0,1.0,2000
+March,Latest-month Logistic Regression,Precision,0.0,0.3333333333333333,2000
+March,Latest-month Logistic Regression,F1,0.0,0.5,2000
+March,Latest-month Logistic Regression,ROC_AUC,0.0,0.7941176470588235,2000
+March,Latest-month Logistic Regression,Average_Precision,0.06406406406406406,0.3,2000
+March,Cumulative Logistic Regression,Recall,0.0,1.0,2000
+March,Cumulative Logistic Regression,Precision,0.0,0.3333333333333333,2000
+March,Cumulative Logistic Regression,F1,0.0,0.4444444444444444,2000
+March,Cumulative Logistic Regression,ROC_AUC,0.0,0.7941176470588235,2000
+March,Cumulative Logistic Regression,Average_Precision,0.0638579756226815,0.3333333333333333,2000
+May,Logistic Regression,Recall,0.0,0.0,2000
+May,Logistic Regression,Precision,0.0,0.0,2000
+May,Logistic Regression,F1,0.0,0.0,2000
+May,Logistic Regression,ROC_AUC,0.12745098039215685,0.5490196078431373,2000
+May,Logistic Regression,Average_Precision,0.06944243256743257,0.14800133689839545,2000
+May,Decision Tree,Recall,0.0,0.0,2000
+May,Decision Tree,Precision,0.0,0.0,2000
+May,Decision Tree,F1,0.0,0.0,2000
+May,Decision Tree,ROC_AUC,0.29411764705882354,0.4411764705882353,2000
+May,Decision Tree,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+May,KNN,Recall,0.0,0.0,2000
+May,KNN,Precision,0.0,0.0,2000
+May,KNN,F1,0.0,0.0,2000
+May,KNN,ROC_AUC,0.45588235294117646,0.5,2000
+May,KNN,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+May,Naive Bayes,Recall,0.0,0.0,2000
+May,Naive Bayes,Precision,0.0,0.0,2000
+May,Naive Bayes,F1,0.0,0.0,2000
+May,Naive Bayes,ROC_AUC,0.11764705882352941,0.6767156862745085,2000
+May,Naive Bayes,Average_Precision,0.07171717171717172,0.23076923076923078,2000
+May,SVM,Recall,0.0,0.0,2000
+May,SVM,Precision,0.0,0.0,2000
+May,SVM,F1,0.0,0.0,2000
+May,SVM,ROC_AUC,0.058823529411764705,0.3333333333333333,2000
+May,SVM,Average_Precision,0.061105281492210596,0.10344827586206896,2000
+May,DummyClassifier (prior),Recall,0.0,0.0,2000
+May,DummyClassifier (prior),Precision,0.0,0.0,2000
+May,DummyClassifier (prior),F1,0.0,0.0,2000
+May,DummyClassifier (prior),ROC_AUC,0.5,0.5,2000
+May,DummyClassifier (prior),Average_Precision,0.08108108108108109,0.08108108108108109,2000
+May,Flag-all,Recall,1.0,1.0,2000
+May,Flag-all,Precision,0.08108108108108109,0.08108108108108109,2000
+May,Flag-all,F1,0.15,0.15,2000
+May,Flag-all,ROC_AUC,0.5,0.5,2000
+May,Flag-all,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+May,Latest-month Logistic Regression,Recall,0.0,0.0,2000
+May,Latest-month Logistic Regression,Precision,0.0,0.0,2000
+May,Latest-month Logistic Regression,F1,0.0,0.0,2000
+May,Latest-month Logistic Regression,ROC_AUC,0.24509803921568626,0.7843137254901961,2000
+May,Latest-month Logistic Regression,Average_Precision,0.08624708624708624,0.25,2000
+May,Cumulative Logistic Regression,Recall,0.0,0.0,2000
+May,Cumulative Logistic Regression,Precision,0.0,0.0,2000
+May,Cumulative Logistic Regression,F1,0.0,0.0,2000
+May,Cumulative Logistic Regression,ROC_AUC,0.13725490196078433,0.470833333333332,2000
+May,Cumulative Logistic Regression,Average_Precision,0.06736111111111111,0.13043478260869565,2000
+June,Logistic Regression,Recall,0.0,1.0,2000
+June,Logistic Regression,Precision,0.0,0.5,2000
+June,Logistic Regression,F1,0.0,0.5714285714285715,2000
+June,Logistic Regression,ROC_AUC,0.47058823529411764,0.9215686274509803,2000
+June,Logistic Regression,Average_Precision,0.11779448621553884,0.738095238095238,2000
+June,Decision Tree,Recall,0.0,0.0,2000
+June,Decision Tree,Precision,0.0,0.0,2000
+June,Decision Tree,F1,0.0,0.0,2000
+June,Decision Tree,ROC_AUC,0.36764705882352944,0.4852941176470588,2000
+June,Decision Tree,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+June,KNN,Recall,0.0,0.0,2000
+June,KNN,Precision,0.0,0.0,2000
+June,KNN,F1,0.0,0.0,2000
+June,KNN,ROC_AUC,0.5,0.5,2000
+June,KNN,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+June,Naive Bayes,Recall,0.0,0.0,2000
+June,Naive Bayes,Precision,0.0,0.0,2000
+June,Naive Bayes,F1,0.0,0.0,2000
+June,Naive Bayes,ROC_AUC,0.3235294117647059,0.803921568627451,2000
+June,Naive Bayes,Average_Precision,0.09335637480798771,0.2727272727272727,2000
+June,SVM,Recall,0.0,0.0,2000
+June,SVM,Precision,0.0,0.0,2000
+June,SVM,F1,0.0,0.0,2000
+June,SVM,ROC_AUC,0.09803921568627451,0.47058823529411764,2000
+June,SVM,Average_Precision,0.0660825341297605,0.125,2000
+June,DummyClassifier (prior),Recall,0.0,0.0,2000
+June,DummyClassifier (prior),Precision,0.0,0.0,2000
+June,DummyClassifier (prior),F1,0.0,0.0,2000
+June,DummyClassifier (prior),ROC_AUC,0.5,0.5,2000
+June,DummyClassifier (prior),Average_Precision,0.08108108108108109,0.08108108108108109,2000
+June,Flag-all,Recall,1.0,1.0,2000
+June,Flag-all,Precision,0.08108108108108109,0.08108108108108109,2000
+June,Flag-all,F1,0.15,0.15,2000
+June,Flag-all,ROC_AUC,0.5,0.5,2000
+June,Flag-all,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+June,Latest-month Logistic Regression,Recall,0.0,1.0,2000
+June,Latest-month Logistic Regression,Precision,0.0,0.5,2000
+June,Latest-month Logistic Regression,F1,0.0,0.6666666666666666,2000
+June,Latest-month Logistic Regression,ROC_AUC,0.7156862745098039,0.9803921568627451,2000
+June,Latest-month Logistic Regression,Average_Precision,0.19996753246753246,0.8666666666666666,2000
+June,Cumulative Logistic Regression,Recall,0.0,1.0,2000
+June,Cumulative Logistic Regression,Precision,0.0,1.0,2000
+June,Cumulative Logistic Regression,F1,0.0,0.6666666666666666,2000
+June,Cumulative Logistic Regression,ROC_AUC,0.5588235294117647,0.9316176470588222,2000
+June,Cumulative Logistic Regression,Average_Precision,0.13986928104575164,0.75,2000
+July,Logistic Regression,Recall,0.0,1.0,2000
+July,Logistic Regression,Precision,0.0,0.75,2000
+July,Logistic Regression,F1,0.0,0.6666666666666666,2000
+July,Logistic Regression,ROC_AUC,0.5098039215686274,0.9411764705882353,2000
+July,Logistic Regression,Average_Precision,0.12677983248635424,0.6,2000
+July,Decision Tree,Recall,0.0,0.0,2000
+July,Decision Tree,Precision,0.0,0.0,2000
+July,Decision Tree,F1,0.0,0.0,2000
+July,Decision Tree,ROC_AUC,0.36764705882352944,0.4852941176470588,2000
+July,Decision Tree,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+July,KNN,Recall,0.0,0.0,2000
+July,KNN,Precision,0.0,0.0,2000
+July,KNN,F1,0.0,0.0,2000
+July,KNN,ROC_AUC,0.5,0.5,2000
+July,KNN,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+July,Naive Bayes,Recall,0.0,0.0,2000
+July,Naive Bayes,Precision,0.0,0.0,2000
+July,Naive Bayes,F1,0.0,0.0,2000
+July,Naive Bayes,ROC_AUC,0.33308823529411763,0.8529411764705882,2000
+July,Naive Bayes,Average_Precision,0.09523809523809523,0.39999999999999997,2000
+July,SVM,Recall,0.0,0.0,2000
+July,SVM,Precision,0.0,0.0,2000
+July,SVM,F1,0.0,0.0,2000
+July,SVM,ROC_AUC,0.23529411764705882,0.8333333333333334,2000
+July,SVM,Average_Precision,0.08421052631578947,0.37048611111111046,2000
+July,DummyClassifier (prior),Recall,0.0,0.0,2000
+July,DummyClassifier (prior),Precision,0.0,0.0,2000
+July,DummyClassifier (prior),F1,0.0,0.0,2000
+July,DummyClassifier (prior),ROC_AUC,0.5,0.5,2000
+July,DummyClassifier (prior),Average_Precision,0.08108108108108109,0.08108108108108109,2000
+July,Flag-all,Recall,1.0,1.0,2000
+July,Flag-all,Precision,0.08108108108108109,0.08108108108108109,2000
+July,Flag-all,F1,0.15,0.15,2000
+July,Flag-all,ROC_AUC,0.5,0.5,2000
+July,Flag-all,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+July,Latest-month Logistic Regression,Recall,0.0,1.0,2000
+July,Latest-month Logistic Regression,Precision,0.0,0.6016666666666576,2000
+July,Latest-month Logistic Regression,F1,0.0,0.6666666666666666,2000
+July,Latest-month Logistic Regression,ROC_AUC,0.7254901960784313,0.9803921568627451,2000
+July,Latest-month Logistic Regression,Average_Precision,0.2,0.8666666666666666,2000
+July,Cumulative Logistic Regression,Recall,0.0,1.0,2000
+July,Cumulative Logistic Regression,Precision,0.0,1.0,2000
+July,Cumulative Logistic Regression,F1,0.0,0.8,2000
+July,Cumulative Logistic Regression,ROC_AUC,0.7941176470588235,1.0,2000
+July,Cumulative Logistic Regression,Average_Precision,0.25,1.0,2000
+September,Logistic Regression,Recall,0.0,0.0,2000
+September,Logistic Regression,Precision,0.0,0.0,2000
+September,Logistic Regression,F1,0.0,0.0,2000
+September,Logistic Regression,ROC_AUC,0.4117647058823529,0.8529411764705882,2000
+September,Logistic Regression,Average_Precision,0.10449203852021358,0.40476190476190477,2000
+September,Decision Tree,Recall,0.0,0.0,2000
+September,Decision Tree,Precision,0.0,0.0,2000
+September,Decision Tree,F1,0.0,0.0,2000
+September,Decision Tree,ROC_AUC,0.5,0.5,2000
+September,Decision Tree,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+September,KNN,Recall,0.0,0.0,2000
+September,KNN,Precision,0.0,0.0,2000
+September,KNN,F1,0.0,0.0,2000
+September,KNN,ROC_AUC,0.5,0.5,2000
+September,KNN,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+September,Naive Bayes,Recall,0.0,0.0,2000
+September,Naive Bayes,Precision,0.0,0.0,2000
+September,Naive Bayes,F1,0.0,0.0,2000
+September,Naive Bayes,ROC_AUC,0.47058823529411764,0.9705882352941176,2000
+September,Naive Bayes,Average_Precision,0.11365369946605644,0.75,2000
+September,SVM,Recall,0.0,0.0,2000
+September,SVM,Precision,0.0,0.0,2000
+September,SVM,F1,0.0,0.0,2000
+September,SVM,ROC_AUC,0.17647058823529413,0.7549019607843137,2000
+September,SVM,Average_Precision,0.07647682178932179,0.2727272727272727,2000
+September,DummyClassifier (prior),Recall,0.0,0.0,2000
+September,DummyClassifier (prior),Precision,0.0,0.0,2000
+September,DummyClassifier (prior),F1,0.0,0.0,2000
+September,DummyClassifier (prior),ROC_AUC,0.5,0.5,2000
+September,DummyClassifier (prior),Average_Precision,0.08108108108108109,0.08108108108108109,2000
+September,Flag-all,Recall,1.0,1.0,2000
+September,Flag-all,Precision,0.08108108108108109,0.08108108108108109,2000
+September,Flag-all,F1,0.15,0.15,2000
+September,Flag-all,ROC_AUC,0.5,0.5,2000
+September,Flag-all,Average_Precision,0.08108108108108109,0.08108108108108109,2000
+September,Latest-month Logistic Regression,Recall,1.0,1.0,2000
+September,Latest-month Logistic Regression,Precision,0.11538461538461539,0.21428571428571427,2000
+September,Latest-month Logistic Regression,F1,0.20689655172413793,0.35294117647058826,2000
+September,Latest-month Logistic Regression,ROC_AUC,0.5588235294117647,1.0,2000
+September,Latest-month Logistic Regression,Average_Precision,0.13397058823529412,1.0,2000
+September,Cumulative Logistic Regression,Recall,0.0,1.0,2000
+September,Cumulative Logistic Regression,Precision,0.0,1.0,2000
+September,Cumulative Logistic Regression,F1,0.0,1.0,2000
+September,Cumulative Logistic Regression,ROC_AUC,0.8627450980392157,1.0,2000
+September,Cumulative Logistic Regression,Average_Precision,0.3333333333333333,1.0,2000

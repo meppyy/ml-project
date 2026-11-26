@@ -1,0 +1,50 @@
+{
+  "development_period": [
+    1901,
+    1980
+  ],
+  "final_test_period": [
+    1981,
+    2017
+  ],
+  "inner_folds": [
+    {
+      "train": [
+        1901,
+        1957
+      ],
+      "validation": [
+        1958,
+        1960
+      ]
+    },
+    {
+      "train": [
+        1901,
+        1960
+      ],
+      "validation": [
+        1961,
+        1980
+      ]
+    }
+  ],
+  "primary_cutoff": "June",
+  "secondary_cutoffs": [
+    "March",
+    "May",
+    "July",
+    "September"
+  ],
+  "success_target": {
+    "recall_min": 0.8,
+    "fpr_max": 0.2
+  },
+  "primary_selected_model": "Logistic Regression",
+  "primary_selected_params": {
+    "C": 0.1
+  },
+  "selection_basis": "No June candidate met both development targets; selected highest F1, then recall and simplicity",
+  "random_state": 42,
+  "note": "Original shuffled-CV work examined the full period; revised holdout is chronological but not a previously unexamined external dataset."
+}

@@ -1,0 +1,1036 @@
+YEAR,CUTOFF,MODEL,PARAMS,FOLD,ACTUAL,PREDICTED,SCORE
+1958,March,Logistic Regression,"{""C"": 1.0}",1,1,0,0.12289986064843134
+1959,March,Logistic Regression,"{""C"": 1.0}",1,0,0,0.0036611691314460174
+1960,March,Logistic Regression,"{""C"": 1.0}",1,0,0,0.28178499866616263
+1961,March,Logistic Regression,"{""C"": 1.0}",2,1,0,0.030517276084956333
+1962,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.028580110394517112
+1963,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.44394846231792984
+1964,March,Logistic Regression,"{""C"": 1.0}",2,0,1,0.8780983284187971
+1965,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.34120350324230636
+1966,March,Logistic Regression,"{""C"": 1.0}",2,0,1,0.8752865854980197
+1967,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.24252831104561606
+1968,March,Logistic Regression,"{""C"": 1.0}",2,0,1,0.8798568822983652
+1969,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.23894468139061723
+1970,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.13913753764741646
+1971,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.03756056418431356
+1972,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.0905592890649053
+1973,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.234148964882019
+1974,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.21868282128042316
+1975,March,Logistic Regression,"{""C"": 1.0}",2,0,1,0.7021320810206096
+1976,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.3360589819440064
+1977,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.2813741150458789
+1978,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.30884404897000534
+1979,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.058832866209067955
+1980,March,Logistic Regression,"{""C"": 1.0}",2,0,0,0.34076126245079924
+1958,March,Decision Tree,"{""max_depth"": 3}",1,1,0,0.0
+1959,March,Decision Tree,"{""max_depth"": 3}",1,0,0,0.0
+1960,March,Decision Tree,"{""max_depth"": 3}",1,0,0,0.0
+1961,March,Decision Tree,"{""max_depth"": 3}",2,1,0,0.0
+1962,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1963,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1964,March,Decision Tree,"{""max_depth"": 3}",2,0,1,0.9666666666666667
+1965,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1966,March,Decision Tree,"{""max_depth"": 3}",2,0,1,0.9666666666666667
+1967,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1968,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1969,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1970,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1971,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1972,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1973,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1974,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1975,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1976,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1977,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1978,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1979,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1980,March,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1958,March,KNN,"{""n_neighbors"": 3}",1,1,0,0.0
+1959,March,KNN,"{""n_neighbors"": 3}",1,0,0,0.0
+1960,March,KNN,"{""n_neighbors"": 3}",1,0,0,0.0
+1961,March,KNN,"{""n_neighbors"": 3}",2,1,0,0.0
+1962,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1963,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1964,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.27561808818035066
+1965,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1966,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.25574328458791645
+1967,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1968,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1969,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1970,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1971,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1972,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1973,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1974,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1975,March,KNN,"{""n_neighbors"": 3}",2,0,1,0.5896913050309962
+1976,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1977,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1978,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1979,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1980,March,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1958,March,Naive Bayes,"{""var_smoothing"": 1e-09}",1,1,0,0.0
+1959,March,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0,0.0
+1960,March,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0,0.0
+1961,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,1,0,1.3066167863783435e-25
+1962,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,4.930014729891642e-10
+1963,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,0.1795506076793402
+1964,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,1,0.9315483949770779
+1965,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.2049586920994923e-10
+1966,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,1,0.937696574109595
+1967,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.52983461832989e-13
+1968,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,3.9764456126235176e-07
+1969,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.263850408179237e-17
+1970,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.611419711981847e-12
+1971,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.9475804042254016e-18
+1972,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.33713622531235e-34
+1973,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,3.373047245523192e-24
+1974,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.0067468956396135e-20
+1975,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,1,0.9471084218021376
+1976,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.3464942102118516e-16
+1977,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,8.547053927854661e-11
+1978,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.1195092479485866e-08
+1979,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.2950862294740303e-25
+1980,March,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.496205533099657e-16
+1958,March,SVM,"{""C"": 10.0}",1,1,0,-2.006197972117928
+1959,March,SVM,"{""C"": 10.0}",1,0,0,-3.1780299894248785
+1960,March,SVM,"{""C"": 10.0}",1,0,0,-2.217393729320689
+1961,March,SVM,"{""C"": 10.0}",2,1,0,-4.214298060022816
+1962,March,SVM,"{""C"": 10.0}",2,0,0,-4.289894542044708
+1963,March,SVM,"{""C"": 10.0}",2,0,0,-2.65628712765959
+1964,March,SVM,"{""C"": 10.0}",2,0,0,-0.1222782946744978
+1965,March,SVM,"{""C"": 10.0}",2,0,0,-4.784126172792904
+1966,March,SVM,"{""C"": 10.0}",2,0,0,-0.025531980099928298
+1967,March,SVM,"{""C"": 10.0}",2,0,0,-5.039634767185946
+1968,March,SVM,"{""C"": 10.0}",2,0,0,-5.054629158864654
+1969,March,SVM,"{""C"": 10.0}",2,0,0,-4.5282323595620015
+1970,March,SVM,"{""C"": 10.0}",2,0,0,-3.3820952826528545
+1971,March,SVM,"{""C"": 10.0}",2,0,0,-4.383038679228267
+1972,March,SVM,"{""C"": 10.0}",2,0,0,-4.656888237371686
+1973,March,SVM,"{""C"": 10.0}",2,0,0,-5.015855370666342
+1974,March,SVM,"{""C"": 10.0}",2,0,0,-4.71240941858823
+1975,March,SVM,"{""C"": 10.0}",2,0,1,0.2876679051321718
+1976,March,SVM,"{""C"": 10.0}",2,0,0,-4.896289425457834
+1977,March,SVM,"{""C"": 10.0}",2,0,0,-2.205024140479502
+1978,March,SVM,"{""C"": 10.0}",2,0,0,-1.9927207038057642
+1979,March,SVM,"{""C"": 10.0}",2,0,0,-3.671313715652663
+1980,March,SVM,"{""C"": 10.0}",2,0,0,-4.957462526899069
+1958,May,Logistic Regression,"{""C"": 0.1}",1,1,0,0.3349513643583217
+1959,May,Logistic Regression,"{""C"": 0.1}",1,0,0,0.06926836549091318
+1960,May,Logistic Regression,"{""C"": 0.1}",1,0,0,0.3074899408709522
+1961,May,Logistic Regression,"{""C"": 0.1}",2,1,0,0.16372436054441872
+1962,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.19118596681262492
+1963,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.4646742292698396
+1964,May,Logistic Regression,"{""C"": 0.1}",2,0,1,0.6164912802856966
+1965,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.36625218628399653
+1966,May,Logistic Regression,"{""C"": 0.1}",2,0,1,0.7418567481182109
+1967,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.273428390412433
+1968,May,Logistic Regression,"{""C"": 0.1}",2,0,1,0.7247752482699671
+1969,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.3056423023061962
+1970,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.3043301976177937
+1971,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.1873716138538111
+1972,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.2060977464198163
+1973,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.27867287884550834
+1974,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.3022489799020921
+1975,May,Logistic Regression,"{""C"": 0.1}",2,0,1,0.5807709216533066
+1976,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.32934166918196195
+1977,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.337775441500213
+1978,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.3464957806479541
+1979,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.09057665702302221
+1980,May,Logistic Regression,"{""C"": 0.1}",2,0,0,0.3114817241557246
+1958,May,Decision Tree,"{""max_depth"": 2}",1,1,0,0.0
+1959,May,Decision Tree,"{""max_depth"": 2}",1,0,0,0.0
+1960,May,Decision Tree,"{""max_depth"": 2}",1,0,0,0.0
+1961,May,Decision Tree,"{""max_depth"": 2}",2,1,0,0.0
+1962,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1963,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1964,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1965,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1966,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1967,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1968,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1969,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1970,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1971,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1972,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1973,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1974,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1975,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1976,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1977,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1978,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1979,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1980,May,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1958,May,KNN,"{""n_neighbors"": 3}",1,1,0,0.0
+1959,May,KNN,"{""n_neighbors"": 3}",1,0,0,0.0
+1960,May,KNN,"{""n_neighbors"": 3}",1,0,0,0.0
+1961,May,KNN,"{""n_neighbors"": 3}",2,1,0,0.0
+1962,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1963,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.3046321331996703
+1964,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.23600991188814793
+1965,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1966,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1967,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1968,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1969,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1970,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1971,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1972,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1973,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1974,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1975,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1976,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1977,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1978,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1979,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1980,May,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1958,May,Naive Bayes,"{""var_smoothing"": 1e-09}",1,1,0,0.0
+1959,May,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0,0.0
+1960,May,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0,0.0
+1961,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,1,0,4.38446410486417e-27
+1962,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,3.604754630322092e-11
+1963,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,0.04808132814897974
+1964,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,0.056545801377958525
+1965,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,3.3438708055431657e-10
+1966,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,0.04896896259659984
+1967,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.1842786194740567e-16
+1968,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,3.179874117321303e-07
+1969,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.1752022397811697e-16
+1970,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.6129252550250468e-11
+1971,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.3439566036637899e-17
+1972,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,6.3108476620625e-36
+1973,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,5.180650085624112e-24
+1974,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.1726108869849765e-19
+1975,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,1,0.9835832819134784
+1976,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.2951646251493617e-16
+1977,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.2350736953734528e-10
+1978,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.1013690248414665e-11
+1979,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.3390906477996345e-34
+1980,May,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.468228874815665e-16
+1958,May,SVM,"{""C"": 1.0}",1,1,0,-0.9916733937943106
+1959,May,SVM,"{""C"": 1.0}",1,0,0,-1.6629017629958907
+1960,May,SVM,"{""C"": 1.0}",1,0,0,-1.6123908291143276
+1961,May,SVM,"{""C"": 1.0}",2,1,0,-1.3850992002073403
+1962,May,SVM,"{""C"": 1.0}",2,0,0,-1.2846853236769085
+1963,May,SVM,"{""C"": 1.0}",2,0,0,-0.7049269205998088
+1964,May,SVM,"{""C"": 1.0}",2,0,0,-0.562895398409482
+1965,May,SVM,"{""C"": 1.0}",2,0,0,-0.6323603806947411
+1966,May,SVM,"{""C"": 1.0}",2,0,0,-0.7968228385589666
+1967,May,SVM,"{""C"": 1.0}",2,0,0,-1.2218301483753051
+1968,May,SVM,"{""C"": 1.0}",2,0,0,-1.0490629841389763
+1969,May,SVM,"{""C"": 1.0}",2,0,0,-1.0245639516184948
+1970,May,SVM,"{""C"": 1.0}",2,0,0,-0.7018447021543108
+1971,May,SVM,"{""C"": 1.0}",2,0,0,-1.488123936223949
+1972,May,SVM,"{""C"": 1.0}",2,0,0,-1.5899234935583384
+1973,May,SVM,"{""C"": 1.0}",2,0,0,-1.3424441170602897
+1974,May,SVM,"{""C"": 1.0}",2,0,0,-1.1100771583415958
+1975,May,SVM,"{""C"": 1.0}",2,0,0,-0.03852811383565857
+1976,May,SVM,"{""C"": 1.0}",2,0,0,-1.2864630190813429
+1977,May,SVM,"{""C"": 1.0}",2,0,0,-0.7301630054455002
+1978,May,SVM,"{""C"": 1.0}",2,0,0,-1.1370393969987211
+1979,May,SVM,"{""C"": 1.0}",2,0,0,-1.649053809016641
+1980,May,SVM,"{""C"": 1.0}",2,0,0,-1.2158530572225619
+1958,June,Logistic Regression,"{""C"": 0.1}",1,1,0,0.17324889578587993
+1959,June,Logistic Regression,"{""C"": 0.1}",1,0,0,0.13587512359508486
+1960,June,Logistic Regression,"{""C"": 0.1}",1,0,0,0.03246757463031121
+1961,June,Logistic Regression,"{""C"": 0.1}",2,1,0,0.44714181309406614
+1962,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.053325420977969024
+1963,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.1487417350011431
+1964,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.21813694677463258
+1965,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.21348448274667658
+1966,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.4323740960899031
+1967,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.12589880254277092
+1968,June,Logistic Regression,"{""C"": 0.1}",2,0,1,0.6323902033776843
+1969,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.1663658388953322
+1970,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.17094003757884488
+1971,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.2898523145587445
+1972,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.079300232509457
+1973,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.16889405988126857
+1974,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.06289440865503938
+1975,June,Logistic Regression,"{""C"": 0.1}",2,0,1,0.6515124906146748
+1976,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.04674041404890196
+1977,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.2409423190962982
+1978,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.3839093427491731
+1979,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.06042611563997868
+1980,June,Logistic Regression,"{""C"": 0.1}",2,0,0,0.27081460168983373
+1958,June,Decision Tree,"{""max_depth"": 3}",1,1,0,0.0
+1959,June,Decision Tree,"{""max_depth"": 3}",1,0,0,0.0
+1960,June,Decision Tree,"{""max_depth"": 3}",1,0,0,0.0
+1961,June,Decision Tree,"{""max_depth"": 3}",2,1,0,0.0
+1962,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1963,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1964,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1965,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1966,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1967,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1968,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1969,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1970,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1971,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1972,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1973,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1974,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1975,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1976,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1977,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1978,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1979,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1980,June,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1958,June,KNN,"{""n_neighbors"": 3}",1,1,0,0.0
+1959,June,KNN,"{""n_neighbors"": 3}",1,0,0,0.0
+1960,June,KNN,"{""n_neighbors"": 3}",1,0,0,0.0
+1961,June,KNN,"{""n_neighbors"": 3}",2,1,0,0.0
+1962,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1963,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1964,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1965,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1966,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1967,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1968,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1969,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1970,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1971,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1972,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1973,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1974,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1975,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.3273733300644727
+1976,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1977,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1978,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1979,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1980,June,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1958,June,Naive Bayes,"{""var_smoothing"": 1e-09}",1,1,0,0.0
+1959,June,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0,0.0
+1960,June,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0,0.0
+1961,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,1,0,1.662459151114279e-26
+1962,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.4355693182394396e-13
+1963,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,0.0020388598890038567
+1964,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,0.0020693589987358825
+1965,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.0245541150895068e-10
+1966,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,0.00611416508873849
+1967,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.191941419115507e-17
+1968,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.1580972628613947e-07
+1969,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.360415007723532e-17
+1970,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.8113366711087305e-12
+1971,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,3.066802676444062e-17
+1972,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.8052165604743573e-37
+1973,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.8718253758507365e-24
+1974,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.0506562657930547e-21
+1975,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,1,0.9917198298417284
+1976,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,4.624961569115779e-19
+1977,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,3.846928722581146e-11
+1978,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.1568494924648288e-11
+1979,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,3.6045928296387677e-35
+1980,June,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.4198146024072253e-16
+1958,June,SVM,"{""C"": 10.0}",1,1,0,-1.088474225171493
+1959,June,SVM,"{""C"": 10.0}",1,0,0,-1.3571902967332918
+1960,June,SVM,"{""C"": 10.0}",1,0,0,-1.5245916076869415
+1961,June,SVM,"{""C"": 10.0}",2,1,0,-1.3983669498254088
+1962,June,SVM,"{""C"": 10.0}",2,0,0,-1.4941977136674396
+1963,June,SVM,"{""C"": 10.0}",2,0,0,-1.8706570024931384
+1964,June,SVM,"{""C"": 10.0}",2,0,0,-2.0213663169799347
+1965,June,SVM,"{""C"": 10.0}",2,0,0,-1.7088954941643235
+1966,June,SVM,"{""C"": 10.0}",2,0,0,-1.5337222072711367
+1967,June,SVM,"{""C"": 10.0}",2,0,0,-2.107422446642156
+1968,June,SVM,"{""C"": 10.0}",2,0,0,-1.2925013912839998
+1969,June,SVM,"{""C"": 10.0}",2,0,0,-1.621258529774871
+1970,June,SVM,"{""C"": 10.0}",2,0,0,-1.088361399506846
+1971,June,SVM,"{""C"": 10.0}",2,0,0,-1.390337828318791
+1972,June,SVM,"{""C"": 10.0}",2,0,0,-1.8650543265176576
+1973,June,SVM,"{""C"": 10.0}",2,0,0,-1.7996589047471687
+1974,June,SVM,"{""C"": 10.0}",2,0,0,-1.632606872384994
+1975,June,SVM,"{""C"": 10.0}",2,0,1,0.36547993799698175
+1976,June,SVM,"{""C"": 10.0}",2,0,0,-1.60229350095211
+1977,June,SVM,"{""C"": 10.0}",2,0,0,-1.1038568744497346
+1978,June,SVM,"{""C"": 10.0}",2,0,0,-1.2533792724691943
+1979,June,SVM,"{""C"": 10.0}",2,0,0,-1.7566832185917818
+1980,June,SVM,"{""C"": 10.0}",2,0,0,-1.5035557238071184
+1958,July,Logistic Regression,"{""C"": 0.1}",1,1,0,0.03371454373718719
+1959,July,Logistic Regression,"{""C"": 0.1}",1,0,0,0.3188834023841829
+1960,July,Logistic Regression,"{""C"": 0.1}",1,0,0,0.02867529028275305
+1961,July,Logistic Regression,"{""C"": 0.1}",2,1,1,0.6261900050006921
+1962,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.18259553753688343
+1963,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.1618993138794377
+1964,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.229277703836035
+1965,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.1292330290436983
+1966,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.35778156250821075
+1967,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.12280077763259932
+1968,July,Logistic Regression,"{""C"": 0.1}",2,0,1,0.8055982279252886
+1969,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.20367009599026015
+1970,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.15559659670685683
+1971,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.21162875328291264
+1972,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.1196512074657334
+1973,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.12087521539654054
+1974,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.15074931351787768
+1975,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.4667018854379317
+1976,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.05664172266976036
+1977,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.2750487347828423
+1978,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.3550736157428678
+1979,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.060011878655131884
+1980,July,Logistic Regression,"{""C"": 0.1}",2,0,0,0.219358602844671
+1958,July,Decision Tree,"{""max_depth"": 3}",1,1,0,0.0
+1959,July,Decision Tree,"{""max_depth"": 3}",1,0,0,0.0
+1960,July,Decision Tree,"{""max_depth"": 3}",1,0,0,0.0
+1961,July,Decision Tree,"{""max_depth"": 3}",2,1,0,0.0
+1962,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1963,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1964,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1965,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1966,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1967,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1968,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1969,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1970,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1971,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1972,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1973,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1974,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1975,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1976,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1977,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1978,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1979,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1980,July,Decision Tree,"{""max_depth"": 3}",2,0,0,0.0
+1958,July,KNN,"{""n_neighbors"": 3}",1,1,0,0.0
+1959,July,KNN,"{""n_neighbors"": 3}",1,0,0,0.0
+1960,July,KNN,"{""n_neighbors"": 3}",1,0,0,0.0
+1961,July,KNN,"{""n_neighbors"": 3}",2,1,0,0.0
+1962,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1963,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1964,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1965,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1966,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1967,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1968,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1969,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1970,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1971,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1972,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1973,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1974,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1975,July,KNN,"{""n_neighbors"": 3}",2,0,1,0.6582224028790998
+1976,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1977,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1978,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1979,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1980,July,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1958,July,Naive Bayes,"{""var_smoothing"": 1e-09}",1,1,0,0.0
+1959,July,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0,0.0
+1960,July,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0,0.0
+1961,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,1,0,6.126721918061644e-26
+1962,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.0200233741837663e-13
+1963,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,0.0007232766652407036
+1964,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,0.0007819960026344303
+1965,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,4.4720668876410615e-11
+1966,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,0.002062396298714227
+1967,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,8.057634198679702e-18
+1968,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,4.705806275843036e-06
+1969,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.0656231931719611e-17
+1970,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,9.890086739726196e-13
+1971,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.0200304129252612e-17
+1972,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,9.852737967827675e-38
+1973,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,6.383578073883104e-25
+1974,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.2185345013540269e-21
+1975,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,1,0.9778299519894782
+1976,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.5366125548025683e-19
+1977,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.4490276809186553e-11
+1978,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,3.932413226043698e-12
+1979,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.2045334984235686e-35
+1980,July,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,5.3561480567842226e-17
+1958,July,SVM,"{""C"": 0.1}",1,1,0,-1.217096157933458
+1959,July,SVM,"{""C"": 0.1}",1,0,0,-0.647567344024111
+1960,July,SVM,"{""C"": 0.1}",1,0,0,-0.9868276841679517
+1961,July,SVM,"{""C"": 0.1}",2,1,0,-0.5901547481391431
+1962,July,SVM,"{""C"": 0.1}",2,0,0,-0.7428878179659641
+1963,July,SVM,"{""C"": 0.1}",2,0,0,-0.7013384283384496
+1964,July,SVM,"{""C"": 0.1}",2,0,0,-0.707989852010883
+1965,July,SVM,"{""C"": 0.1}",2,0,0,-0.6492876658816473
+1966,July,SVM,"{""C"": 0.1}",2,0,0,-0.34240443921589875
+1967,July,SVM,"{""C"": 0.1}",2,0,0,-0.9597999593527275
+1968,July,SVM,"{""C"": 0.1}",2,0,0,-0.19825352718331324
+1969,July,SVM,"{""C"": 0.1}",2,0,0,-0.7917993226435791
+1970,July,SVM,"{""C"": 0.1}",2,0,0,-0.38410397459541257
+1971,July,SVM,"{""C"": 0.1}",2,0,0,-0.7616753915446074
+1972,July,SVM,"{""C"": 0.1}",2,0,0,-0.8837177720344527
+1973,July,SVM,"{""C"": 0.1}",2,0,0,-0.9373389628609743
+1974,July,SVM,"{""C"": 0.1}",2,0,0,-0.9282394141807885
+1975,July,SVM,"{""C"": 0.1}",2,0,0,-0.02449976649959873
+1976,July,SVM,"{""C"": 0.1}",2,0,0,-0.885180952543187
+1977,July,SVM,"{""C"": 0.1}",2,0,0,-0.4015058499546166
+1978,July,SVM,"{""C"": 0.1}",2,0,0,-0.3662130588306702
+1979,July,SVM,"{""C"": 0.1}",2,0,0,-1.0739877322190967
+1980,July,SVM,"{""C"": 0.1}",2,0,0,-0.9115895345263122
+1958,September,Logistic Regression,"{""C"": 0.1}",1,1,0,0.030864129709944614
+1959,September,Logistic Regression,"{""C"": 0.1}",1,0,0,0.34130238285714193
+1960,September,Logistic Regression,"{""C"": 0.1}",1,0,0,0.029495787124240627
+1961,September,Logistic Regression,"{""C"": 0.1}",2,1,1,0.529944928969587
+1962,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.09386664098232891
+1963,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.13858516238007015
+1964,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.06381171182785668
+1965,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.08567545785973735
+1966,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.08068794674385646
+1967,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.17262181035845545
+1968,September,Logistic Regression,"{""C"": 0.1}",2,0,1,0.5895270317951007
+1969,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.11731142690700058
+1970,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.14331949561194152
+1971,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.08438612590042432
+1972,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.09360741511028282
+1973,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.19979030511791107
+1974,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.059256839554026594
+1975,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.13523886437330046
+1976,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.05252441609012417
+1977,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.1618593734099897
+1978,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.4895734695403019
+1979,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.045364608078568125
+1980,September,Logistic Regression,"{""C"": 0.1}",2,0,0,0.22967105923181907
+1958,September,Decision Tree,"{""max_depth"": 2}",1,1,0,0.0
+1959,September,Decision Tree,"{""max_depth"": 2}",1,0,0,0.0
+1960,September,Decision Tree,"{""max_depth"": 2}",1,0,0,0.0
+1961,September,Decision Tree,"{""max_depth"": 2}",2,1,1,0.9354838709677419
+1962,September,Decision Tree,"{""max_depth"": 2}",2,0,1,0.9354838709677419
+1963,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1964,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1965,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1966,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1967,September,Decision Tree,"{""max_depth"": 2}",2,0,1,0.9354838709677419
+1968,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1969,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1970,September,Decision Tree,"{""max_depth"": 2}",2,0,1,0.9354838709677419
+1971,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1972,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1973,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1974,September,Decision Tree,"{""max_depth"": 2}",2,0,1,0.9354838709677419
+1975,September,Decision Tree,"{""max_depth"": 2}",2,0,1,0.9354838709677419
+1976,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1977,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1978,September,Decision Tree,"{""max_depth"": 2}",2,0,1,0.9354838709677419
+1979,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1980,September,Decision Tree,"{""max_depth"": 2}",2,0,0,0.0
+1958,September,KNN,"{""n_neighbors"": 3}",1,1,0,0.0
+1959,September,KNN,"{""n_neighbors"": 3}",1,0,0,0.0
+1960,September,KNN,"{""n_neighbors"": 3}",1,0,0,0.0
+1961,September,KNN,"{""n_neighbors"": 3}",2,1,0,0.0
+1962,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1963,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1964,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1965,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1966,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1967,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1968,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1969,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1970,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.30212338308831366
+1971,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1972,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1973,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1974,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1975,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1976,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1977,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1978,September,KNN,"{""n_neighbors"": 3}",2,0,1,0.6099294467427162
+1979,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1980,September,KNN,"{""n_neighbors"": 3}",2,0,0,0.0
+1958,September,Naive Bayes,"{""var_smoothing"": 1e-09}",1,1,0,0.0
+1959,September,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0,0.0
+1960,September,Naive Bayes,"{""var_smoothing"": 1e-09}",1,0,0,0.0
+1961,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,1,0,1.6520567417262723e-26
+1962,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.2471078967813269e-13
+1963,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,0.0015424341654094675
+1964,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,0.0010281706226520427
+1965,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,3.11149976834483e-17
+1966,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.8481800389308565e-15
+1967,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.1937638646960516e-17
+1968,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,4.5421962168185356e-09
+1969,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.5343357546250825e-24
+1970,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,5.290644545668958e-12
+1971,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.3441629538919074e-20
+1972,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,5.251378357753573e-44
+1973,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.0242982728438965e-24
+1974,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.444853130937652e-21
+1975,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,1,0.8776619493105391
+1976,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.4983858900194267e-23
+1977,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,3.4509262843378725e-21
+1978,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,1.453991870760407e-11
+1979,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,2.978404828203844e-38
+1980,September,Naive Bayes,"{""var_smoothing"": 1e-09}",2,0,0,7.07076547905434e-18
+1958,September,SVM,"{""C"": 1.0}",1,1,0,-1.1620367341637143
+1959,September,SVM,"{""C"": 1.0}",1,0,0,-0.6744678996653302
+1960,September,SVM,"{""C"": 1.0}",1,0,0,-1.047140105217356
+1961,September,SVM,"{""C"": 1.0}",2,1,0,-0.7770659607543123
+1962,September,SVM,"{""C"": 1.0}",2,0,0,-1.1266696619649437
+1963,September,SVM,"{""C"": 1.0}",2,0,0,-1.024342197226499
+1964,September,SVM,"{""C"": 1.0}",2,0,0,-1.2624617215210456
+1965,September,SVM,"{""C"": 1.0}",2,0,0,-1.1307761993137038
+1966,September,SVM,"{""C"": 1.0}",2,0,0,-1.3224354057798346
+1967,September,SVM,"{""C"": 1.0}",2,0,0,-1.0530326239672594
+1968,September,SVM,"{""C"": 1.0}",2,0,0,-0.6334948221000937
+1969,September,SVM,"{""C"": 1.0}",2,0,0,-1.3779682700243134
+1970,September,SVM,"{""C"": 1.0}",2,0,0,-0.5658402545102269
+1971,September,SVM,"{""C"": 1.0}",2,0,0,-1.3596850432077792
+1972,September,SVM,"{""C"": 1.0}",2,0,0,-1.3187487878853177
+1973,September,SVM,"{""C"": 1.0}",2,0,0,-1.0296418597264316
+1974,September,SVM,"{""C"": 1.0}",2,0,0,-1.2590166467868986
+1975,September,SVM,"{""C"": 1.0}",2,0,0,-1.1416670801525435
+1976,September,SVM,"{""C"": 1.0}",2,0,0,-1.2431818983711604
+1977,September,SVM,"{""C"": 1.0}",2,0,0,-1.1627659805723516
+1978,September,SVM,"{""C"": 1.0}",2,0,0,-0.34300972232632865
+1979,September,SVM,"{""C"": 1.0}",2,0,0,-1.525295201363723
+1980,September,SVM,"{""C"": 1.0}",2,0,0,-1.2423484031176266
+1958,March,DummyClassifier (prior),fixed baseline,1,1,0,0.017543859649122806
+1959,March,DummyClassifier (prior),fixed baseline,1,0,0,0.017543859649122806
+1960,March,DummyClassifier (prior),fixed baseline,1,0,0,0.017543859649122806
+1961,March,DummyClassifier (prior),fixed baseline,2,1,0,0.03333333333333333
+1962,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1963,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1964,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1965,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1966,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1967,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1968,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1969,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1970,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1971,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1972,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1973,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1974,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1975,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1976,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1977,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1978,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1979,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1980,March,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1958,March,Flag-all,fixed baseline,1,1,1,1.0
+1959,March,Flag-all,fixed baseline,1,0,1,1.0
+1960,March,Flag-all,fixed baseline,1,0,1,1.0
+1961,March,Flag-all,fixed baseline,2,1,1,1.0
+1962,March,Flag-all,fixed baseline,2,0,1,1.0
+1963,March,Flag-all,fixed baseline,2,0,1,1.0
+1964,March,Flag-all,fixed baseline,2,0,1,1.0
+1965,March,Flag-all,fixed baseline,2,0,1,1.0
+1966,March,Flag-all,fixed baseline,2,0,1,1.0
+1967,March,Flag-all,fixed baseline,2,0,1,1.0
+1968,March,Flag-all,fixed baseline,2,0,1,1.0
+1969,March,Flag-all,fixed baseline,2,0,1,1.0
+1970,March,Flag-all,fixed baseline,2,0,1,1.0
+1971,March,Flag-all,fixed baseline,2,0,1,1.0
+1972,March,Flag-all,fixed baseline,2,0,1,1.0
+1973,March,Flag-all,fixed baseline,2,0,1,1.0
+1974,March,Flag-all,fixed baseline,2,0,1,1.0
+1975,March,Flag-all,fixed baseline,2,0,1,1.0
+1976,March,Flag-all,fixed baseline,2,0,1,1.0
+1977,March,Flag-all,fixed baseline,2,0,1,1.0
+1978,March,Flag-all,fixed baseline,2,0,1,1.0
+1979,March,Flag-all,fixed baseline,2,0,1,1.0
+1980,March,Flag-all,fixed baseline,2,0,1,1.0
+1958,March,Latest-month Logistic Regression,fixed baseline,1,1,1,0.5498991238023052
+1959,March,Latest-month Logistic Regression,fixed baseline,1,0,0,0.03066222972047547
+1960,March,Latest-month Logistic Regression,fixed baseline,1,0,0,0.32652493788027565
+1961,March,Latest-month Logistic Regression,fixed baseline,2,1,0,0.08119070162884376
+1962,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.3348572531026219
+1963,March,Latest-month Logistic Regression,fixed baseline,2,0,1,0.7644234630710689
+1964,March,Latest-month Logistic Regression,fixed baseline,2,0,1,0.7343219487573042
+1965,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.20044369352887423
+1966,March,Latest-month Logistic Regression,fixed baseline,2,0,1,0.7402970469966871
+1967,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.16633623689195776
+1968,March,Latest-month Logistic Regression,fixed baseline,2,0,1,0.9148303838401769
+1969,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.12645574716476846
+1970,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.1768586409339392
+1971,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.13060211149250836
+1972,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.048548720104030954
+1973,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.08543079016521551
+1974,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.10503873483835828
+1975,March,Latest-month Logistic Regression,fixed baseline,2,0,1,0.6861533927529087
+1976,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.13776909241050816
+1977,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.20044369352887423
+1978,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.23285692277752704
+1979,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.08258230549976177
+1980,March,Latest-month Logistic Regression,fixed baseline,2,0,0,0.13630974670161247
+1958,March,Cumulative Logistic Regression,fixed baseline,1,1,1,0.506321274775407
+1959,March,Cumulative Logistic Regression,fixed baseline,1,0,0,0.23208495994153552
+1960,March,Cumulative Logistic Regression,fixed baseline,1,0,0,0.39379360205981656
+1961,March,Cumulative Logistic Regression,fixed baseline,2,1,0,0.3970076536457039
+1962,March,Cumulative Logistic Regression,fixed baseline,2,0,1,0.7141850031887867
+1963,March,Cumulative Logistic Regression,fixed baseline,2,0,1,0.7227297411123087
+1964,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.49458839373110824
+1965,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.31387528602361364
+1966,March,Cumulative Logistic Regression,fixed baseline,2,0,1,0.5021319830867178
+1967,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.31691582430985576
+1968,March,Cumulative Logistic Regression,fixed baseline,2,0,1,0.7315104859042703
+1969,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.2730488277186502
+1970,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.39652617143874
+1971,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.4644728983327907
+1972,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.21432218673059533
+1973,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.21432218673059533
+1974,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.25164628509962567
+1975,March,Cumulative Logistic Regression,fixed baseline,2,0,1,0.5641388681769728
+1976,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.2501339510424738
+1977,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.34405640396561654
+1978,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.363832846691533
+1979,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.3395307542735752
+1980,March,Cumulative Logistic Regression,fixed baseline,2,0,0,0.24675340810192622
+1958,May,DummyClassifier (prior),fixed baseline,1,1,0,0.017543859649122806
+1959,May,DummyClassifier (prior),fixed baseline,1,0,0,0.017543859649122806
+1960,May,DummyClassifier (prior),fixed baseline,1,0,0,0.017543859649122806
+1961,May,DummyClassifier (prior),fixed baseline,2,1,0,0.03333333333333333
+1962,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1963,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1964,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1965,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1966,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1967,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1968,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1969,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1970,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1971,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1972,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1973,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1974,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1975,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1976,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1977,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1978,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1979,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1980,May,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1958,May,Flag-all,fixed baseline,1,1,1,1.0
+1959,May,Flag-all,fixed baseline,1,0,1,1.0
+1960,May,Flag-all,fixed baseline,1,0,1,1.0
+1961,May,Flag-all,fixed baseline,2,1,1,1.0
+1962,May,Flag-all,fixed baseline,2,0,1,1.0
+1963,May,Flag-all,fixed baseline,2,0,1,1.0
+1964,May,Flag-all,fixed baseline,2,0,1,1.0
+1965,May,Flag-all,fixed baseline,2,0,1,1.0
+1966,May,Flag-all,fixed baseline,2,0,1,1.0
+1967,May,Flag-all,fixed baseline,2,0,1,1.0
+1968,May,Flag-all,fixed baseline,2,0,1,1.0
+1969,May,Flag-all,fixed baseline,2,0,1,1.0
+1970,May,Flag-all,fixed baseline,2,0,1,1.0
+1971,May,Flag-all,fixed baseline,2,0,1,1.0
+1972,May,Flag-all,fixed baseline,2,0,1,1.0
+1973,May,Flag-all,fixed baseline,2,0,1,1.0
+1974,May,Flag-all,fixed baseline,2,0,1,1.0
+1975,May,Flag-all,fixed baseline,2,0,1,1.0
+1976,May,Flag-all,fixed baseline,2,0,1,1.0
+1977,May,Flag-all,fixed baseline,2,0,1,1.0
+1978,May,Flag-all,fixed baseline,2,0,1,1.0
+1979,May,Flag-all,fixed baseline,2,0,1,1.0
+1980,May,Flag-all,fixed baseline,2,0,1,1.0
+1958,May,Latest-month Logistic Regression,fixed baseline,1,1,0,0.35050264384381963
+1959,May,Latest-month Logistic Regression,fixed baseline,1,0,0,0.3565589335311224
+1960,May,Latest-month Logistic Regression,fixed baseline,1,0,0,0.1976093940060394
+1961,May,Latest-month Logistic Regression,fixed baseline,2,1,1,0.6056144593931939
+1962,May,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5936257701387223
+1963,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4547778830796376
+1964,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4274885585898787
+1965,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4801675426330758
+1966,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4276625521674208
+1967,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.49366437416851533
+1968,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4254020465093791
+1969,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4858924251013235
+1970,May,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5132992236170284
+1971,May,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5258974564605908
+1972,May,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5779305090359879
+1973,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4384397000377575
+1974,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4832735178568285
+1975,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.45702621404223837
+1976,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4192452564179169
+1977,May,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5209765357713886
+1978,May,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5608509925254254
+1979,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.44185561362024584
+1980,May,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4320617100974987
+1958,May,Cumulative Logistic Regression,fixed baseline,1,1,0,0.396650771729777
+1959,May,Cumulative Logistic Regression,fixed baseline,1,0,0,0.4210756860842428
+1960,May,Cumulative Logistic Regression,fixed baseline,1,0,0,0.2671442469394693
+1961,May,Cumulative Logistic Regression,fixed baseline,2,1,1,0.6522429263557784
+1962,May,Cumulative Logistic Regression,fixed baseline,2,0,1,0.6799451390270982
+1963,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.44071799615356105
+1964,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.34696361053197583
+1965,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.4285334791249284
+1966,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.4111917535805396
+1967,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.42185227113594265
+1968,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.41898642687321613
+1969,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.4367259940847798
+1970,May,Cumulative Logistic Regression,fixed baseline,2,0,1,0.5198166059107348
+1971,May,Cumulative Logistic Regression,fixed baseline,2,0,1,0.5376361064682764
+1972,May,Cumulative Logistic Regression,fixed baseline,2,0,1,0.5655395102565467
+1973,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.3540551923206483
+1974,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.43625687500319826
+1975,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.4389949846900792
+1976,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.3317855765853237
+1977,May,Cumulative Logistic Regression,fixed baseline,2,0,1,0.5005161180128774
+1978,May,Cumulative Logistic Regression,fixed baseline,2,0,1,0.5530039136772641
+1979,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.3184651731807111
+1980,May,Cumulative Logistic Regression,fixed baseline,2,0,0,0.3380873327439971
+1958,June,DummyClassifier (prior),fixed baseline,1,1,0,0.017543859649122806
+1959,June,DummyClassifier (prior),fixed baseline,1,0,0,0.017543859649122806
+1960,June,DummyClassifier (prior),fixed baseline,1,0,0,0.017543859649122806
+1961,June,DummyClassifier (prior),fixed baseline,2,1,0,0.03333333333333333
+1962,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1963,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1964,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1965,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1966,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1967,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1968,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1969,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1970,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1971,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1972,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1973,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1974,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1975,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1976,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1977,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1978,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1979,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1980,June,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1958,June,Flag-all,fixed baseline,1,1,1,1.0
+1959,June,Flag-all,fixed baseline,1,0,1,1.0
+1960,June,Flag-all,fixed baseline,1,0,1,1.0
+1961,June,Flag-all,fixed baseline,2,1,1,1.0
+1962,June,Flag-all,fixed baseline,2,0,1,1.0
+1963,June,Flag-all,fixed baseline,2,0,1,1.0
+1964,June,Flag-all,fixed baseline,2,0,1,1.0
+1965,June,Flag-all,fixed baseline,2,0,1,1.0
+1966,June,Flag-all,fixed baseline,2,0,1,1.0
+1967,June,Flag-all,fixed baseline,2,0,1,1.0
+1968,June,Flag-all,fixed baseline,2,0,1,1.0
+1969,June,Flag-all,fixed baseline,2,0,1,1.0
+1970,June,Flag-all,fixed baseline,2,0,1,1.0
+1971,June,Flag-all,fixed baseline,2,0,1,1.0
+1972,June,Flag-all,fixed baseline,2,0,1,1.0
+1973,June,Flag-all,fixed baseline,2,0,1,1.0
+1974,June,Flag-all,fixed baseline,2,0,1,1.0
+1975,June,Flag-all,fixed baseline,2,0,1,1.0
+1976,June,Flag-all,fixed baseline,2,0,1,1.0
+1977,June,Flag-all,fixed baseline,2,0,1,1.0
+1978,June,Flag-all,fixed baseline,2,0,1,1.0
+1979,June,Flag-all,fixed baseline,2,0,1,1.0
+1980,June,Flag-all,fixed baseline,2,0,1,1.0
+1958,June,Latest-month Logistic Regression,fixed baseline,1,1,0,0.021684652763375778
+1959,June,Latest-month Logistic Regression,fixed baseline,1,0,0,0.3164809627913028
+1960,June,Latest-month Logistic Regression,fixed baseline,1,0,0,0.0002614545005404044
+1961,June,Latest-month Logistic Regression,fixed baseline,2,1,1,0.7972308903134655
+1962,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.04661913820183658
+1963,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.10324237002930958
+1964,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.09604940501914878
+1965,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.27243995060103526
+1966,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.1725083798565414
+1967,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.21325605389232338
+1968,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.39825050830827213
+1969,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.22189942600070722
+1970,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.2071257531216916
+1971,June,Latest-month Logistic Regression,fixed baseline,2,0,1,0.668640306295184
+1972,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.10787244748216104
+1973,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.29506424939134424
+1974,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.05259732167230777
+1975,June,Latest-month Logistic Regression,fixed baseline,2,0,1,0.6356730903584226
+1976,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.03572417566081647
+1977,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.2746184841623953
+1978,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4858190696531434
+1979,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.2558450659664861
+1980,June,Latest-month Logistic Regression,fixed baseline,2,0,0,0.46825891099614936
+1958,June,Cumulative Logistic Regression,fixed baseline,1,1,0,0.45926918740234157
+1959,June,Cumulative Logistic Regression,fixed baseline,1,0,1,0.756917015823853
+1960,June,Cumulative Logistic Regression,fixed baseline,1,0,0,0.47618966921446787
+1961,June,Cumulative Logistic Regression,fixed baseline,2,1,1,0.9566497076817239
+1962,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.08646512862672384
+1963,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.02674134392840767
+1964,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.009593791107817972
+1965,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.1027475938499428
+1966,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.04295168023291764
+1967,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.06565361078844155
+1968,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.18036815139540816
+1969,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.07983996925601373
+1970,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.14608887902973558
+1971,June,Cumulative Logistic Regression,fixed baseline,2,0,1,0.7470791274077282
+1972,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.08815192685596938
+1973,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.059156492554964406
+1974,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.010019525037226354
+1975,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.4876443476541626
+1976,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.002069170304624752
+1977,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.18797815579559546
+1978,June,Cumulative Logistic Regression,fixed baseline,2,0,1,0.5588127837780985
+1979,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.03217316462076088
+1980,June,Cumulative Logistic Regression,fixed baseline,2,0,0,0.12347672031270385
+1958,July,DummyClassifier (prior),fixed baseline,1,1,0,0.017543859649122806
+1959,July,DummyClassifier (prior),fixed baseline,1,0,0,0.017543859649122806
+1960,July,DummyClassifier (prior),fixed baseline,1,0,0,0.017543859649122806
+1961,July,DummyClassifier (prior),fixed baseline,2,1,0,0.03333333333333333
+1962,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1963,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1964,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1965,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1966,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1967,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1968,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1969,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1970,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1971,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1972,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1973,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1974,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1975,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1976,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1977,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1978,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1979,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1980,July,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1958,July,Flag-all,fixed baseline,1,1,1,1.0
+1959,July,Flag-all,fixed baseline,1,0,1,1.0
+1960,July,Flag-all,fixed baseline,1,0,1,1.0
+1961,July,Flag-all,fixed baseline,2,1,1,1.0
+1962,July,Flag-all,fixed baseline,2,0,1,1.0
+1963,July,Flag-all,fixed baseline,2,0,1,1.0
+1964,July,Flag-all,fixed baseline,2,0,1,1.0
+1965,July,Flag-all,fixed baseline,2,0,1,1.0
+1966,July,Flag-all,fixed baseline,2,0,1,1.0
+1967,July,Flag-all,fixed baseline,2,0,1,1.0
+1968,July,Flag-all,fixed baseline,2,0,1,1.0
+1969,July,Flag-all,fixed baseline,2,0,1,1.0
+1970,July,Flag-all,fixed baseline,2,0,1,1.0
+1971,July,Flag-all,fixed baseline,2,0,1,1.0
+1972,July,Flag-all,fixed baseline,2,0,1,1.0
+1973,July,Flag-all,fixed baseline,2,0,1,1.0
+1974,July,Flag-all,fixed baseline,2,0,1,1.0
+1975,July,Flag-all,fixed baseline,2,0,1,1.0
+1976,July,Flag-all,fixed baseline,2,0,1,1.0
+1977,July,Flag-all,fixed baseline,2,0,1,1.0
+1978,July,Flag-all,fixed baseline,2,0,1,1.0
+1979,July,Flag-all,fixed baseline,2,0,1,1.0
+1980,July,Flag-all,fixed baseline,2,0,1,1.0
+1958,July,Latest-month Logistic Regression,fixed baseline,1,1,0,0.0009420075906951006
+1959,July,Latest-month Logistic Regression,fixed baseline,1,0,0,0.34548854084426767
+1960,July,Latest-month Logistic Regression,fixed baseline,1,0,0,0.004300986269044896
+1961,July,Latest-month Logistic Regression,fixed baseline,2,1,1,0.6691462107005305
+1962,July,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5549404409966896
+1963,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.41316570009671166
+1964,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.43370916159807815
+1965,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.27242723673296565
+1966,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.34440575139195523
+1967,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4259443979980149
+1968,July,Latest-month Logistic Regression,fixed baseline,2,0,1,0.7514413879825053
+1969,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.47331803874645983
+1970,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.320355253660817
+1971,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.3709542717325215
+1972,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.40968916340886713
+1973,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.3341961310385418
+1974,July,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5871245582320778
+1975,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.3060869005296441
+1976,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.36686266807730394
+1977,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4331620902984225
+1978,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.3932154088134093
+1979,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.37884321235626756
+1980,July,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4335875761867947
+1958,July,Cumulative Logistic Regression,fixed baseline,1,1,0,0.00516258109973639
+1959,July,Cumulative Logistic Regression,fixed baseline,1,0,1,0.6100743686648823
+1960,July,Cumulative Logistic Regression,fixed baseline,1,0,0,0.0165698323491141
+1961,July,Cumulative Logistic Regression,fixed baseline,2,1,1,0.9120214463202537
+1962,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.3751278064709801
+1963,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.14975230386550445
+1964,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.1130951605357241
+1965,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.1253589698447949
+1966,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.12982196918375047
+1967,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.216771039882148
+1968,July,Cumulative Logistic Regression,fixed baseline,2,0,1,0.7208745337002733
+1969,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.2774253966586322
+1970,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.18414778985119407
+1971,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.4910164293827357
+1972,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.2249000913589663
+1973,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.13930269688874838
+1974,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.22022103222661948
+1975,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.2960471961332149
+1976,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.045493356724455404
+1977,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.3192113805039123
+1978,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.43397554830976776
+1979,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.13722870975038717
+1980,July,Cumulative Logistic Regression,fixed baseline,2,0,0,0.2769894295409401
+1958,September,DummyClassifier (prior),fixed baseline,1,1,0,0.017543859649122806
+1959,September,DummyClassifier (prior),fixed baseline,1,0,0,0.017543859649122806
+1960,September,DummyClassifier (prior),fixed baseline,1,0,0,0.017543859649122806
+1961,September,DummyClassifier (prior),fixed baseline,2,1,0,0.03333333333333333
+1962,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1963,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1964,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1965,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1966,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1967,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1968,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1969,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1970,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1971,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1972,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1973,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1974,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1975,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1976,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1977,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1978,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1979,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1980,September,DummyClassifier (prior),fixed baseline,2,0,0,0.03333333333333333
+1958,September,Flag-all,fixed baseline,1,1,1,1.0
+1959,September,Flag-all,fixed baseline,1,0,1,1.0
+1960,September,Flag-all,fixed baseline,1,0,1,1.0
+1961,September,Flag-all,fixed baseline,2,1,1,1.0
+1962,September,Flag-all,fixed baseline,2,0,1,1.0
+1963,September,Flag-all,fixed baseline,2,0,1,1.0
+1964,September,Flag-all,fixed baseline,2,0,1,1.0
+1965,September,Flag-all,fixed baseline,2,0,1,1.0
+1966,September,Flag-all,fixed baseline,2,0,1,1.0
+1967,September,Flag-all,fixed baseline,2,0,1,1.0
+1968,September,Flag-all,fixed baseline,2,0,1,1.0
+1969,September,Flag-all,fixed baseline,2,0,1,1.0
+1970,September,Flag-all,fixed baseline,2,0,1,1.0
+1971,September,Flag-all,fixed baseline,2,0,1,1.0
+1972,September,Flag-all,fixed baseline,2,0,1,1.0
+1973,September,Flag-all,fixed baseline,2,0,1,1.0
+1974,September,Flag-all,fixed baseline,2,0,1,1.0
+1975,September,Flag-all,fixed baseline,2,0,1,1.0
+1976,September,Flag-all,fixed baseline,2,0,1,1.0
+1977,September,Flag-all,fixed baseline,2,0,1,1.0
+1978,September,Flag-all,fixed baseline,2,0,1,1.0
+1979,September,Flag-all,fixed baseline,2,0,1,1.0
+1980,September,Flag-all,fixed baseline,2,0,1,1.0
+1958,September,Latest-month Logistic Regression,fixed baseline,1,1,0,0.1876291868358786
+1959,September,Latest-month Logistic Regression,fixed baseline,1,0,1,0.770688471610427
+1960,September,Latest-month Logistic Regression,fixed baseline,1,0,1,0.7159883193225762
+1961,September,Latest-month Logistic Regression,fixed baseline,2,1,0,0.3047677613349984
+1962,September,Latest-month Logistic Regression,fixed baseline,2,0,0,0.3087873717644763
+1963,September,Latest-month Logistic Regression,fixed baseline,2,0,0,0.48220251621362514
+1964,September,Latest-month Logistic Regression,fixed baseline,2,0,0,0.3057699082722012
+1965,September,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5611441642627722
+1966,September,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4088029748150487
+1967,September,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5656877840125488
+1968,September,Latest-month Logistic Regression,fixed baseline,2,0,0,0.3758408937266
+1969,September,Latest-month Logistic Regression,fixed baseline,2,0,0,0.49025077521482546
+1970,September,Latest-month Logistic Regression,fixed baseline,2,0,0,0.49443813244485024
+1971,September,Latest-month Logistic Regression,fixed baseline,2,0,0,0.37001445347117107
+1972,September,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5232028014492041
+1973,September,Latest-month Logistic Regression,fixed baseline,2,0,1,0.6518702203479533
+1974,September,Latest-month Logistic Regression,fixed baseline,2,0,0,0.31924307426314236
+1975,September,Latest-month Logistic Regression,fixed baseline,2,0,0,0.2543456211288599
+1976,September,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5966276326086062
+1977,September,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5064656637264221
+1978,September,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5933150276316733
+1979,September,Latest-month Logistic Regression,fixed baseline,2,0,0,0.4952971932196727
+1980,September,Latest-month Logistic Regression,fixed baseline,2,0,1,0.5723246236818911
+1958,September,Cumulative Logistic Regression,fixed baseline,1,1,0,0.0040999614747888125
+1959,September,Cumulative Logistic Regression,fixed baseline,1,0,1,0.567277954299381
+1960,September,Cumulative Logistic Regression,fixed baseline,1,0,0,0.01946188125273048
+1961,September,Cumulative Logistic Regression,fixed baseline,2,1,1,0.9239620755891095
+1962,September,Cumulative Logistic Regression,fixed baseline,2,0,1,0.5237199287771093
+1963,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.24002675906996787
+1964,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.2858788711452177
+1965,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.1260799457338627
+1966,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.14194492983414378
+1967,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.2670327120404199
+1968,September,Cumulative Logistic Regression,fixed baseline,2,0,1,0.6661141810093539
+1969,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.24693783029372318
+1970,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.288046626024427
+1971,September,Cumulative Logistic Regression,fixed baseline,2,0,1,0.5035422229098271
+1972,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.2043470703624983
+1973,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.16474766269775257
+1974,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.3977373622492093
+1975,September,Cumulative Logistic Regression,fixed baseline,2,0,1,0.5855169470649888
+1976,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.06356383217080121
+1977,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.2463636616921652
+1978,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.41922554774143855
+1979,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.1775806496928312
+1980,September,Cumulative Logistic Regression,fixed baseline,2,0,0,0.27930139159384104
