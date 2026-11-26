@@ -1,0 +1,5 @@
+Scaler,Fold,N,Positive_N,TP,FN,FP,TN,Recall,Precision,F1,FPR,ROC_AUC,Average_Precision
+StandardScaler,1,3,1,0,1,0,2,0.0,0.0,0.0,0.0,1.0,1.0
+StandardScaler,2,20,1,0,1,2,17,0.0,0.0,0.0,0.10526315789473684,0.8947368421052632,0.3333333333333333
+RobustScaler,1,3,1,0,1,0,2,0.0,0.0,0.0,0.0,1.0,1.0
+RobustScaler,2,20,1,0,1,2,17,0.0,0.0,0.0,0.10526315789473684,0.8421052631578947,0.25
