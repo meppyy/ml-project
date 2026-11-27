@@ -1,212 +1,313 @@
-# Kerala Flood-Year Classification Using Machine Learning
+# Exploring Early-Season Rainfall Signals for Historical Flood-Year Classification in Kerala
 
-## 1. Project Overview
+A retrospective machine-learning study investigating whether monthly rainfall observations can distinguish documented major flood years in Kerala, India.
 
-This project investigates whether historical monthly rainfall data can be used to classify documented major flood years in Kerala using classical machine-learning algorithms.
-
-The study examines how classification performance changes when rainfall information is restricted to different prediction cutoffs throughout the year.
-
-**Domain:** Disaster Management  
-**SDGs:** SDG 11 – Sustainable Cities and Communities; SDG 13 – Climate Action  
-**ML Task:** Binary Classification  
-**Algorithms:** Logistic Regression, Decision Tree, KNN, Gaussian Naive Bayes and SVM  
-**Dataset Period:** 1901–2017  
+**Domain:** Disaster Management
+**Problem:** P58
+**ML Task:** Binary Classification
 **Article Type:** Short Communication
+**SDGs:** SDG 11 – Sustainable Cities and Communities; SDG 13 – Climate Action
 
-## 2. Problem Statement
+---
 
-The 2018 Kerala floods caused extensive loss of life and displacement. This project explores whether historical monthly rainfall observations can help distinguish documented major flood years from other years.
+## 1. Research Overview
 
-The rainfall dataset covers 1901–2017. Therefore, 2018 is used only as contextual motivation and is not included as a model observation.
+The study examines whether rainfall observations available at different points during the year contain useful information for distinguishing documented major flood years from other years in Kerala.
 
-The study is retrospective and exploratory. It does not claim to provide an operational flood-warning system.
+Five classical machine-learning classifiers are evaluated across five prediction cutoffs using historical monthly rainfall observations.
+
+The research investigates:
+
+- Whether early-season rainfall carries a detectable signal of documented flood years.
+- How classification performance changes as additional monthly rainfall observations become available.
+- Whether simple rainfall-based predictors provide competitive performance.
+- How chronological evaluation affects the interpretation of model performance.
+- Whether the resulting models meet a predefined recall and false-alarm criterion.
+
+The study is exploratory and retrospective. It does not establish an operational flood-warning system.
+
+## 2. Research Question and Success Criterion
+
+**Research question:**
+
+How early in the year can monthly rainfall observations provide a useful signal for distinguishing documented major flood years in Kerala?
+
+The intended decision-maker is a state disaster-management authority, such as the Kerala State Disaster Management Authority.
+
+The predefined evaluation target is:
+
+- Recall of at least 0.80.
+- False-positive rate of at most 0.20.
+
+The false-positive rate is calculated as:
+
+FPR = FP / (FP + TN)
+
+No substantive model configuration met both criteria on the chronological test set.
 
 ## 3. Dataset
 
 **Dataset:** Rainfall in Kerala (1901–2017)
 
-**Source:** Kaggle, based on India Meteorological Department (IMD) rainfall data.
+**Source:** Kaggle dataset compiled from India Meteorological Department rainfall data.
 
-Dataset:
+Dataset link:
 https://www.kaggle.com/datasets/ggopinathan/rainfall-in-kerala-from-19012017
 
-The dataset contains:
-- 117 annual observations.
-- 19 original columns.
-- Monthly rainfall measurements.
+The original dataset contains:
+
+- 117 annual observations (1901–2017).
+- 19 columns.
+- Monthly rainfall measurements in millimetres.
 - Annual rainfall totals.
 - Seasonal rainfall aggregates.
+- A single geographical subdivision: Kerala.
 
-The dataset represents the Kerala subdivision.
+The dataset contains no missing values or duplicate years in the analysed record.
 
-## 4. Flood-Year Labelling
+The raw dataset is stored at:
+
+`data/raw/Kerala-Rainfall-Historical.csv`
+
+The original flood-year evidence is stored at:
+
+`data/raw/flood_year_evidence.csv`
+
+## 4. Flood-Year Label Definition
 
 The binary target variable is `FLOOD_LABEL`.
 
-- `1`: Year documented as a major flood year in the selected Kerala State Planning Board chronology.
-- `0`: Year not listed in the selected chronology.
+A year receives:
 
-Documented positive years:
+- `1`: If it appears as a major flood year in Table 5.7 of the Kerala State Planning Board committee report.
+- `0`: If it is not listed in the selected chronology.
+
+The six documented positive years are:
 
 1924, 1958, 1961, 1992, 2007 and 2013.
 
-### Class Distribution
-
 | Class | Observations | Percentage |
 |---|---:|---:|
-| Documented major flood | 6 | 5.13% |
-| Not listed | 111 | 94.87% |
+| Documented flood years | 6 | 5.13% |
+| Not listed in chronology | 111 | 94.87% |
 | Total | 117 | 100% |
 
-A zero label does not establish that no flooding occurred during that year. It only indicates that the year was not included in the selected major-flood chronology.
+A zero label does not establish that a year was flood-free. It indicates only that the year was not included in the selected major-flood chronology.
 
-The labelled dataset is stored in:
+The labelled dataset is available at:
 
 `data/processed/kerala_flood_labeled.csv`
 
 ## 5. Exploratory Data Analysis
 
-The EDA examines:
+The exploratory analysis examines:
 
 - Dataset structure and data quality.
-- Missing values and duplicate records.
+- Missing values and duplicate observations.
 - Annual rainfall trends.
-- Average monthly rainfall.
-- Seasonal rainfall distribution.
-- Monthly rainfall variability.
-- Correlations between monthly rainfall variables.
-- Rainfall differences between documented flood years and other years.
-- Month-wise rainfall comparison between documented flood years and other years.
+- Monthly rainfall distributions.
+- Seasonal rainfall contributions.
+- Monthly rainfall variability and outliers.
+- Correlations between rainfall variables.
+- Differences between documented flood years and other years.
 - Individual rainfall profiles of the six documented flood years.
-- Empirical rainfall percentile analysis.
-- Comparison of monthly rainfall distributions across prediction groups.
+- Empirical rainfall percentiles.
 
-Additional analysis examines individual flood years and highlights variations in their monthly rainfall profiles. Four of the six documented flood years rank above the 90th percentile of JJAS rainfall.
+Four of the six documented flood years exceed the 90th percentile of June–September rainfall.
 
-The monthly group comparison shows higher average rainfall during June and July in documented flood years. However, the distributions overlap, and the findings are descriptive rather than causal.
+However, rainfall profiles vary substantially between individual flood years. For example, 1958 and 1992 had near-average or moderately above-average annual rainfall.
 
-The analysis identifies substantial seasonal variation in Kerala rainfall, with June–September contributing the largest share of annual rainfall.
+The results indicate that annual or seasonal rainfall totals alone cannot fully characterise the variation in documented flood years.
 
-Four of the six documented flood years rank above the 90th percentile of JJAS rainfall.
+Figures generated by the analysis are stored in:
 
-## 6. Machine-Learning Methods
+`reports/figures/`
 
-Five classical classification algorithms were evaluated:
+## 6. Prediction Cutoffs and Feature Construction
+
+Five prediction cutoffs were examined.
+
+| Cutoff | Available rainfall features | Number of features |
+|---|---|---:|
+| March | January–March | 3 |
+| May | January–May | 5 |
+| June | January–June | 6 |
+| July | January–July | 7 |
+| September | January–September | 9 |
+
+Only monthly rainfall values available by the selected cutoff are used as model inputs.
+
+Annual and seasonal aggregates containing information from later months are excluded from these prediction experiments.
+
+June is designated as the primary cutoff because it represents the onset of the southwest monsoon. The remaining cutoffs are treated as secondary comparisons.
+
+## 7. Machine-Learning Methods
+
+Five classical classification algorithms are evaluated:
 
 1. Logistic Regression
 2. Decision Tree
 3. K-Nearest Neighbours (KNN)
 4. Gaussian Naive Bayes
-5. Support Vector Machine (SVM)
+5. Support Vector Machine (RBF kernel)
 
-### Preprocessing Pipeline
+### Preprocessing and imbalance handling
 
-The classification pipeline consists of:
+Each classification pipeline follows:
 
-1. StandardScaler
-2. RandomOverSampler
-3. Classification algorithm
+1. Feature standardisation.
+2. Random oversampling of the minority class.
+3. Classifier fitting.
 
-Scaling and random oversampling are applied within the training folds to prevent validation data from influencing preprocessing.
+Preprocessing and oversampling are fitted only on the relevant training data to prevent validation and test observations from influencing the fitted transformations.
 
-## 7. Prediction Cutoffs
+### Baseline comparisons
 
-Five prediction windows were investigated.
+Four baseline approaches are included:
 
-| Cutoff | Available rainfall features |
-|---|---|
-| March | January–March |
-| May | January–May |
-| June | January–June |
-| July | January–July |
-| September | January–September |
+- DummyClassifier using the training prior.
+- Flag-all classifier.
+- Latest-month Logistic Regression.
+- Cumulative-rainfall Logistic Regression.
 
-Only rainfall observations available up to each selected cutoff are used as model features.
+These comparisons help establish whether the five-feature-set classifier pipeline provides an improvement over simpler predictors.
 
-Annual and seasonal aggregates containing information from later months are excluded from these prediction experiments.
+## 8. Experimental Design and Evaluation
 
-## 8. Model Evaluation
+### 8.1 Chronological data partitions
 
-The five classifiers were evaluated using stratified three-fold cross-validation.
+The revised evaluation uses a chronological division.
 
-**Configuration:**
-- Number of folds: 3
-- Shuffle: True
-- Random state: 42
+| Partition | Years | Observations | Documented flood years |
+|---|---|---:|---:|
+| Development | 1901–1980 | 80 | 3 |
+| Final chronological test | 1981–2017 | 37 | 3 |
 
-**Primary evaluation metrics:**
+Development flood years:
+
+1924, 1958 and 1961.
+
+Final-test flood years:
+
+1992, 2007 and 2013.
+
+The final-test period is not used for model fitting, preprocessing, oversampling or model selection in the revised evaluation.
+
+However, the historical record had been examined during the original exploratory work using shuffled cross-validation. Therefore, the chronological test is not claimed to be an entirely untouched external dataset.
+
+### 8.2 Expanding-window validation and hyperparameter selection
+
+Model selection is performed within the development period through two expanding-window validation folds:
+
+| Fold | Training period | Validation period |
+|---|---|---|
+| 1 | 1901–1957 | 1958–1960 |
+| 2 | 1901–1960 | 1961–1980 |
+
+Small hyperparameter grids are evaluated for the five classifiers.
+
+The selected configurations are determined using the predefined success criterion. When no candidate meets both requirements, selection follows the highest F1-score, then recall, followed by model simplicity.
+
+No June candidate met the predefined development success target.
+
+The selected June Logistic Regression configuration uses C = 0.1.
+
+### 8.3 Evaluation metrics
+
+The study reports:
+
 - Recall
 - Precision
 - F1-score
+- False-positive rate
 - ROC-AUC
-- Average Precision (PR-AUC)
+- Average Precision (AP)
 
-Pooled out-of-fold predictions are used for aggregate classification metrics and confusion-matrix calculations.
+Recall is particularly important because missing a documented flood year is considered more costly than issuing an unnecessary alert.
 
-ROC-AUC and PR-AUC are additionally summarised using their mean and standard deviation across individual validation folds.
+Precision and false-positive rate are also reported to expose the cost of false alarms.
 
-### Primary Model Findings
+### 8.4 Uncertainty estimation
 
-Logistic Regression using January–June rainfall achieved:
-- Recall: 0.667
-- F1-score: 0.296
+Recall is accompanied by a 95% Wilson confidence interval.
 
-The fold-level evaluation also indicates:
+Precision, F1-score, ROC-AUC and Average Precision are accompanied by 95% percentile bootstrap intervals based on 2,000 stratified bootstrap resamples.
 
-- July Logistic Regression achieved a mean ROC-AUC of approximately 0.766 (standard deviation 0.199).
-- September Logistic Regression achieved a mean PR-AUC of approximately 0.339 (standard deviation 0.255).
+The uncertainty estimates are interpreted cautiously because the final test period contains only three documented flood years.
 
-The results vary across validation folds and should be interpreted cautiously due to the small number of documented flood observations.
+### 8.5 Additional sensitivity analyses
 
-### Class-Imbalance Experiments
+The revised project includes:
 
-Three approaches were compared:
+- Feature-subset ablation using the development validation folds.
+- Individual-month feature comparisons.
+- IQR-based monthly rainfall outlier detection.
+- StandardScaler versus RobustScaler sensitivity.
+- Classification threshold sensitivity analysis.
+- Individual flood-year detection analysis.
 
-1. Dummy Classifier
-2. Class-Weighted Logistic Regression
-3. RandomOverSampler Logistic Regression
+These supplementary experiments are not treated as independent final-test performance estimates.
 
-The comparison includes pooled classification metrics and fold-level performance summaries.
+## 9. Principal Findings
 
-Neither class weighting nor random oversampling consistently outperformed the other across all prediction cutoffs.
+### 9.1 June cutoff
 
-### Threshold Sensitivity Analysis
+The selected June Logistic Regression model achieved the following on the chronological test:
 
-Five predefined thresholds were examined:
+| Metric | Result |
+|---|---:|
+| Recall | 0.333 |
+| Precision | 0.167 |
+| F1-score | 0.222 |
+| False-positive rate | 0.147 |
+| ROC-AUC | 0.716 |
+| Average Precision | 0.214 |
 
-0.25, 0.35, 0.50, 0.65 and 0.75.
+The model correctly identified one of the three documented flood years in the test period.
 
-The analysis evaluates recall, precision and F1-score for class-weighted and oversampled Logistic Regression.
+### 9.2 Baseline comparison
 
-Fold-level means and standard deviations are reported to illustrate variation across validation folds.
+The June-only Logistic Regression baseline achieved:
 
-These experiments represent threshold sensitivity comparisons, not independently validated optimal operating thresholds.
+- Recall: 0.667.
+- F1-score: 0.364.
+- False-positive rate: 0.176.
+- ROC-AUC: 0.863.
+- Average Precision: 0.353.
 
-### Time-Ordered Validation
+This simple single-feature baseline outperformed the selected June classifier on several evaluation metrics.
 
-A supplementary expanding-window evaluation was conducted using three chronological validation folds.
+### 9.3 Effect of prediction cutoff
 
-The experiment compares a Dummy Classifier, Class-Weighted Logistic Regression and RandomOverSampler Logistic Regression.
+Rainfall available up to March and May did not provide useful discrimination in the revised evaluation.
 
-The validation period contains 87 observations and five documented flood years.
+Performance generally improved when monsoon rainfall observations became available.
 
-Classification metrics are aggregated across validation predictions, while ROC-AUC and PR-AUC are calculated separately within each validation fold.
+Cumulative rainfall through September achieved the highest ROC-AUC in the reported test comparisons:
 
-This provides an additional temporal evaluation, although the limited number of positive validation observations creates substantial uncertainty.
+0.951 (95% bootstrap interval: 0.863–1.000).
 
-### Additional Analysis
+However, September represents a late-season prediction point and should not be interpreted as an early-warning result.
 
-The project also includes:
+### 9.4 Flood-year error analysis
 
-- Individual rainfall-feature ROC-AUC comparisons.
-- Fold-level confusion matrices and metric summaries.
-- A 95% Wilson confidence interval for June Logistic Regression recall.
-- Precision-recall and ROC visualisations.
-- Threshold sensitivity visualisations.
+For the selected June Logistic Regression model:
 
-All findings remain exploratory historical classification results.
+| Flood year | Prediction |
+|---|---|
+| 1992 | Missed |
+| 2007 | Missed |
+| 2013 | Caught |
 
-## 9. Project Structure
+The model's performance demonstrates the difficulty of distinguishing all documented flood years from monthly state-level rainfall totals alone.
+
+### 9.5 Interpretation
+
+No substantive model met the predefined recall and false-alarm target.
+
+The findings suggest that rainfall information becomes more informative around the onset of the monsoon, but the limited number of documented flood years and wide uncertainty intervals prevent strong conclusions about predictive performance.
+
+## 10. Project Structure
 
 ```text
 ml-project/
@@ -217,28 +318,40 @@ ml-project/
 │   │   └── flood_year_evidence.csv
 │   │
 │   └── processed/
-│       ├── feature_cutoff_validation.csv
-│       ├── individual_flood_year_profile.csv
-│       ├── monthly_flood_rainfall_summary.csv
-│       ├── monthly_flood_mean_comparison.csv
+│       ├── kerala_flood_labeled.csv
+│       ├── model_comparison_results.csv
+│       ├── oof_predictions.csv
+│       ├── fold_level_metrics.csv
+│       ├── fold_variability_summary.csv
 │       ├── primary_model_evaluation_summary.csv
-│       ├── supplementary_fold_metrics.csv
-│       ├── supplementary_fold_summary.csv
-│       ├── threshold_fold_metrics.csv
-│       ├── threshold_fold_summary.csv
+│       ├── supplementary_baseline_comparison.csv
 │       ├── threshold_sensitivity_analysis.csv
-│       ├── time_ordered_validation_results.csv
-│       ├── time_ordered_fold_metrics.csv
-│       ├── time_ordered_fold_summary.csv
-│       └── time_ordered_oof_predictions.csv
+│       │
+│       └── time_aware_v1/
+│           ├── protocol_and_selection.json
+│           ├── development_cv_summary.csv
+│           ├── development_cv_fold_metrics.csv
+│           ├── development_hyperparameter_search.csv
+│           ├── development_selected_models.csv
+│           ├── final_test_results.csv
+│           ├── final_test_predictions.csv
+│           ├── final_test_bootstrap_intervals.csv
+│           ├── final_test_flood_year_errors.csv
+│           ├── final_test_false_positive_years.csv
+│           ├── feature_ablation_development_summary.csv
+│           ├── development_feature_outlier_summary.csv
+│           └── scaler_sensitivity_development_summary.csv
 │
 ├── notebooks/
 │   ├── 01_data_exploration.ipynb
 │   ├── 02_flood_year_labeling.ipynb
 │   ├── 03_feature_engineering.ipynb
-│   └── 04_model_training.ipynb
+│   ├── 04_model_training.ipynb
+│   └── 05_time_aware_model_evaluation.ipynb
 │
 ├── reports/
+│   ├── P58_short_communication.pdf
+│   │
 │   └── figures/
 │       ├── annual_rainfall_trend.png
 │       ├── monthly_rainfall.png
@@ -247,23 +360,24 @@ ml-project/
 │       ├── rainfall_correlation.png
 │       ├── flood_vs_nonflood_rainfall.png
 │       ├── monthly_flood_vs_nonflood_rainfall.png
-│       ├── threshold_sensitivity_fold_f1.png
-│       ├── june_precision_recall_curves.png
-│       ├── f1_comparison.png
-│       ├── logistic_cutoff_metrics.png
-│       ├── june_roc_curves.png
-│       └── june_confusion_matrix.png
+│       ├── final_test_june_confusion_matrices.png
+│       ├── final_test_june_precision_recall_curves.png
+│       ├── final_test_roc_auc_cutoff_baselines.png
+│       ├── final_test_cutoff_metric_comparison.png
+│       └── feature_ablation_development_sensitivity.png
 │
 ├── requirements.txt
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
-## 10. Installation and Execution
+## 11. Installation and Reproducibility
 
-### Clone the repository
+### Clone the revised working branch
 
 ```bash
-git clone https://github.com/meppyy/ml-project.git
+git clone --branch evaluation-improvements-v2 https://github.com/meppyy/ml-project.git
+
 cd ml-project
 ```
 
@@ -273,56 +387,116 @@ cd ml-project
 python -m venv .venv
 ```
 
-### Activate on Windows
+### Activate on Windows PowerShell
 
 ```powershell
-.\\.venv\\Scripts\\Activate.ps1
+.venv\Scripts\Activate.ps1
 ```
 
 ### Install dependencies
 
 ```bash
+python -m pip install --upgrade pip
+
 pip install -r requirements.txt
 ```
 
-### Launch Jupyter Notebook
+The project uses the versions specified in `requirements.txt`, including:
+
+- Python 3.13.2 (environment used for the reported experiments).
+- NumPy 2.5.5.
+- pandas 3.1.1.
+- scikit-learn 1.9.1.
+- imbalanced-learn 0.14.2.
+- Matplotlib 3.11.2.
+
+### Launch Jupyter
 
 ```bash
 jupyter notebook
 ```
 
+### Notebook execution order
+
 Execute the notebooks in numerical order:
 
-1. `01_data_exploration.ipynb`
-2. `02_flood_year_labeling.ipynb`
-3. `03_feature_engineering.ipynb`
-4. `04_model_training.ipynb`
+1. `01_data_exploration.ipynb` – Exploratory analysis and rainfall profiles.
+2. `02_flood_year_labeling.ipynb` – Documented flood-year label construction.
+3. `03_feature_engineering.ipynb` – Prediction cutoff and feature validation.
+4. `04_model_training.ipynb` – Original shuffled-CV experiments and supplementary analyses.
+5. `05_time_aware_model_evaluation.ipynb` – Primary chronological development, model selection, final-test evaluation and sensitivity analyses.
 
-The notebooks generate the processed datasets, evaluation results and visualisations stored in the repository.
+**Important:** Notebook 04 preserves the original exploratory shuffled-CV experiments for historical comparison. Its outputs must not be interpreted as the primary revised performance estimates. Notebook 05 contains the primary time-aware evaluation documented in the final article.
 
-## 11. Limitations
+Generated tables and figures are saved under `data/processed/` and `reports/figures/`.
 
-- The dataset contains only 117 annual observations.
-- Only six years are labelled as documented major flood years.
-- The dataset has a highly imbalanced class distribution.
-- Shuffled stratified cross-validation does not simulate forecasting future years.
-- Fold-level metrics are sensitive to individual flood-year observations.
-- State-level monthly rainfall aggregates cannot capture all local hydrological and meteorological factors.
-- The study does not establish operational flood-warning capability.
-- Fold-level evaluation metrics exhibit substantial variability.
-- Threshold sensitivity experiments do not establish an independently validated optimal classification threshold.
-- Chronological validation contains only five positive validation observations.
+## 12. Limitations
 
-Results should therefore be interpreted as exploratory historical classification findings.
+The study has several important limitations:
 
-## 12. References
+- Only 117 annual observations are available.
+- Only six years are included in the selected documented major-flood chronology.
+- The positive class represents 5.13% of the observations.
+- The development validation contains only two positive validation observations.
+- The chronological test contains only three positive observations.
+- A single documented flood year changes test recall by 0.333.
+- The original exploratory analysis examined the full historical record before the revised chronological evaluation.
+- State-level monthly rainfall totals cannot capture district-level extremes, multi-day rainfall intensity, soil saturation, river conditions or reservoir operations.
+- The selected chronology may omit local flooding in years labelled zero.
+- Bootstrap intervals based on only three positive test observations cannot establish uncertainty about future flood years.
 
-1. Government of Kerala, Kerala State Planning Board, *Final Report of the Committee to Examine the Causes of Repeated Extreme Heavy Rainfall Events, Subsequent Floods and Landslides*, December 2019. See Table 5.7.
+The results are therefore exploratory and should not be used as an operational basis for evacuation or public safety decisions.
 
-2. G. Gopinathan, *Rainfall in Kerala from 1901–2017*, Kaggle dataset, based on IMD rainfall data.
+## 13. Data Availability and Licensing
 
-Dataset: https://www.kaggle.com/datasets/ggopinathan/rainfall-in-kerala-from-19012017
+The original rainfall data are attributed to the India Meteorological Department and accessed through the Kaggle dataset and Open Government Data Platform India.
+
+Dataset:
+
+https://www.kaggle.com/datasets/ggopinathan/rainfall-in-kerala-from-19012017
+
+Open Government Data Platform:
+
+https://data.gov.in/resource/sub-divisional-monthly-rainfall-1901-2017
+
+The final article documents that an explicit licence statement was not identified on the OGD platform page. The licence displayed on the Kaggle dataset page takes precedence. The raw CSV is included for reproducibility, without claiming rights beyond those of the original publisher.
+
+The flood-year labels, analysis code and derived results are the author's work.
+
+## 14. Research Article
+
+The final revised Short Communication is available at:
+
+`reports/P58_short_communication.pdf`
+
+The article includes the complete methodology, experimental setup, chronological evaluation, result tables, uncertainty analysis, discussion, references and supplementary tables.
+
+## 15. References
+
+The complete bibliography is provided in the final research article.
+
+Key data and methodological sources include:
+
+1. Government of Kerala, Kerala State Planning Board, *Final Report of the Committee to Examine the Causes of Repeated Extreme Heavy Rainfall Events, Subsequent Floods and Landslides*, December 2019.
+
+2. G. Gopinathan, *Rainfall in Kerala 1901–2017*, Kaggle dataset, based on India Meteorological Department data.
+
+3. C. Bergmeir and J. M. Benítez, "On the use of cross-validation for time series predictor evaluation," Information Sciences, vol. 191, pp. 192–213, 2012.
+
+4. T. Saito and M. Rehmsmeier, "The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets," PLOS ONE, vol. 10, no. 3, 2015.
+
+5. F. Pedregosa et al., "Scikit-learn: Machine Learning in Python," Journal of Machine Learning Research, vol. 12, pp. 2825–2830, 2011.
+
+## 16. AI Use Declaration
+
+Generative AI tools were used as supplementary aids during research-paper preparation and project revision.
+
+Claude (Anthropic) assisted with manuscript drafting, restructuring, figure and table generation, and code review.
+
+ChatGPT (OpenAI) assisted with methodological review, feedback analysis, consistency checks between reported results and implementation, and suggestions for improvements.
+
+The author reviewed and edited AI-generated suggestions, verified the reported numerical results and references, and takes responsibility for the final work.
 
 ---
 
-**Project Status:** Research implementation, evaluation and reproducibility checks completed. Final documentation and submission review in progress.
+**Project status:** Revised chronological evaluation and Short Communication completed; repository reproducibility and final submission verification in progress.
